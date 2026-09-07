@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjIwIiBmaWxsPSIjMGQxYjJhIi8+PHRleHQgeT0iNzUiIHg9IjUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjY4IiBmb250LXdlaWdodD0iOTAwIiBmb250LWZhbWlseT0iQXJpYWwgQmxhY2ssQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iIzEzYjU4ZiI+TTwvdGV4dD48L3N2Zz4=">
 <title>LANTITE Literacy — Complete Prep v3</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -281,6 +282,7 @@ tr:nth-child(even) td{background:#f9f8f5}
 .off-sec-hdr h3{font-size:14px;font-weight:700}
 .off-sec-hdr .meta{font-size:12px;color:var(--muted);margin-top:2px}
 .off-sec-body{padding:0 1.25rem 1.25rem;display:block}
+.qb{margin-bottom:.875rem;padding:.875rem;background:var(--bg);border-radius:10px;border:1px solid var(--border)}
 .off-qb{margin-bottom:.875rem;padding:.875rem;background:var(--bg);border-radius:10px;border:1px solid var(--border)}
 .off-qn{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.35rem}
 .off-qs{font-size:14px;line-height:1.7;margin-bottom:.7rem}
@@ -333,6 +335,46 @@ tr:nth-child(even) td{background:#f9f8f5}
 .footer-contact a:hover{color:var(--teal-m)}
 .footer-copy{text-align:center;font-size:11px;color:rgba(255,255,255,.3);margin-top:1.5rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.08);letter-spacing:.04em}
 @media(max-width:600px){.footer-inner{grid-template-columns:1fr}.footer-contact{text-align:left}}
+
+
+/* ── RULE CARDS ──────────────────────────────────── */
+.rule-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);margin-bottom:1.25rem;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.rule-header{display:flex;align-items:center;gap:12px;padding:1rem 1.25rem;border-bottom:1px solid var(--border)}
+.rc-spell .rule-header{background:linear-gradient(135deg,#f5f0ff,var(--purple-l));border-bottom-color:#d4c8f5}
+.rc-punct .rule-header{background:linear-gradient(135deg,#fffbf0,var(--amber-l));border-bottom-color:#f0d89a}
+.rc-gram .rule-header{background:linear-gradient(135deg,#f0f5ff,var(--blue-l));border-bottom-color:#b8ccf0}
+.rule-num{background:var(--navy);color:#fff;font-size:11px;font-weight:800;padding:4px 10px;border-radius:20px;white-space:nowrap;font-family:var(--mono)}
+.rc-spell .rule-num{background:var(--purple)}
+.rc-punct .rule-num{background:var(--amber)}
+.rc-gram .rule-num{background:var(--blue)}
+.rule-title{font-size:15px;font-weight:700;color:var(--navy)}
+.rule-body{padding:1.25rem}
+.rule-explain{background:var(--bg);border-radius:var(--rs);padding:.875rem 1rem;margin-bottom:1rem;font-size:13.5px;line-height:1.7;border-left:4px solid var(--teal-m)}
+.rule-table-wrap{overflow-x:auto;margin-bottom:1rem;border-radius:var(--rs);border:1px solid var(--border)}
+.rule-tbl{width:100%;border-collapse:collapse;font-size:13px;min-width:300px}
+.rule-tbl th{background:var(--navy);color:#fff;padding:8px 12px;text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.rule-tbl td{padding:8px 12px;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.5}
+.rule-tbl tr:last-child td{border-bottom:none}
+.rule-tbl tr:nth-child(even) td{background:#f9f8f5}
+.rule-examples{margin-bottom:.75rem}
+.rule-eg-title{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:.5rem}
+.rule-eg{padding:.6rem .875rem;border-radius:var(--rs);font-size:13.5px;line-height:1.6;margin-bottom:.4rem}
+.rule-eg.wrong{background:#fff5f5;border-left:4px solid var(--red);color:#333}
+.rule-eg.right{background:#f0fbf5;border-left:4px solid var(--green);color:#333}
+.rule-eg u{text-decoration:underline;font-weight:700}
+.rule-eg.wrong u{color:var(--red)}
+.rule-eg.right u{color:var(--green)}
+.rule-tip{background:linear-gradient(135deg,#fff8e0,var(--amber-l));border:1px solid #f0d89a;border-radius:var(--rs);padding:.75rem 1rem;font-size:13px;line-height:1.6;color:#7a4800}
+
+
+/* Reading passage */
+.read-pass{background:linear-gradient(135deg,#f8f6f0,#f3f0e8);border-left:4px solid var(--teal-m);border-radius:0 var(--rs) var(--rs) 0;padding:1rem 1.25rem;margin-bottom:1rem;font-size:13.5px;line-height:1.9;color:#333}
+.read-pass p{margin-bottom:.75rem}
+.read-pass p:last-child{margin-bottom:0}
+.pass-label{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--teal);display:block;margin-bottom:.75rem}
+.sec-sub{font-size:14px;font-weight:700;color:var(--navy);border-left:4px solid var(--teal-m);padding:.5rem .875rem;background:var(--teal-l);border-radius:0 var(--rs) var(--rs) 0;margin-bottom:.875rem}
+.call-purple{background:#f5f0ff;border:1px solid #c4a9f5;border-radius:var(--rs);padding:.75rem 1rem;margin-bottom:1rem;font-size:13.5px;color:#3d2a8a}
+.call-blue{background:#f0f5ff;border:1px solid #a0b8f0;border-radius:var(--rs);padding:.75rem 1rem;margin-bottom:1rem;font-size:13.5px;color:#0e3d70}
 
 </style>
 </head>
@@ -388,621 +430,936 @@ tr:nth-child(even) td{background:#f9f8f5}
 
 <!-- SPELLING PAGE - reused from v2 core content -->
 <div id="page-spelling" class="page">
-<div class="sec-title"><span class="tag t-spell">Spelling</span> Complete Spelling Reference — Australian English</div>
-<div class="sec-sub">1. Australian vs American / British Spelling</div>
-<div class="tbl"><table><thead><tr><th>Pattern</th><th>Australian ✓</th><th>American ✗</th><th>Examples</th><th>Memory tip</th></tr></thead><tbody>
-<tr><td>-our / -or</td><td class="aus">-our</td><td class="us">-or</td><td>colour, honour, behaviour, neighbour, flavour, humour, labour, favour, rumour, glamour</td><td>Australian spelling is more generous — it keeps the U</td></tr>
-<tr><td>-re / -er</td><td class="aus">-re</td><td class="us">-er</td><td>centre, theatre, litre, fibre, metre, calibre, lustre, spectre</td><td>Reverse the last 2 letters: cen-TRE not cen-TER</td></tr>
-<tr><td>-ise / -ize</td><td class="aus">-ise</td><td class="us">-ize</td><td>organise, recognise, apologise, realise, emphasise, specialise, criticise, stabilise</td><td>Australia ALWAYS -ise. Never -ize.</td></tr>
-<tr><td>-yse / -yze</td><td class="aus">-yse</td><td class="us">-yze</td><td>analyse, paralyse, breathalyse, electrolyse</td><td>NEVER -yze in Australia. This rule has NO exceptions.</td></tr>
-<tr><td>-ogue / -og</td><td class="aus">-ogue</td><td class="us">-og</td><td>catalogue, dialogue, analogue, monologue, prologue, epilogue</td><td>Keep the full French ending: -ogue</td></tr>
-<tr><td>double-l</td><td class="aus">double l</td><td class="us">single l</td><td>travelling, cancelled, labelled, modelling, counsellor, signalling, quarrelling</td><td>When adding vowel suffix to word ending in -l, double it</td></tr>
-<tr><td>-ence / -ense (noun)</td><td class="aus">-ence</td><td class="us">-ense</td><td>defence, licence (noun), offence, pretence</td><td>Australian noun = -ence</td></tr>
-<tr><td>program</td><td class="aus">program</td><td class="us">program</td><td>school program, computer program, TV program</td><td>Macquarie Dictionary: 'program' is preferred for ALL contexts</td></tr>
-</tbody></table></div>
-<div class="sec-sub">2. Noun vs Verb Pairs — C/S Rule</div>
-<div class="call call-purple">🔑 <strong>LANTITE tests this constantly.</strong> Noun uses C; verb uses S.</div>
-<div class="g2">
-<div class="rc rc-spell"><h3>📋 The C/S Rule</h3><ul>
-<li><strong>advice</strong> (noun) vs <strong>advise</strong> (verb)</li>
-<li><strong>practice</strong> (noun) vs <strong>practise</strong> (verb)</li>
-<li><strong>licence</strong> (noun) vs <strong>license</strong> (verb)</li>
-<li><strong>device</strong> (noun) vs <strong>devise</strong> (verb)</li>
-<li><strong>prophecy</strong> (noun) vs <strong>prophesy</strong> (verb)</li>
-</ul><div class="mem"><strong>🧠 Memory</strong>NouN has N like adviCe. Verb has V like adviSe. Nouns use C; verbs use S.</div></div>
-<div class="rc rc-spell"><h3>🔬 Examples in context</h3><div class="ex">
-<div class="ex-hd">Advice / Advise</div>
-<div class="ex-row"><span class="r">✓</span> She gave me good <strong>advice</strong>. (noun)</div>
-<div class="ex-row"><span class="r">✓</span> I will <strong>advise</strong> you on the matter. (verb)</div>
-<div class="ex-row"><span class="w">✗</span> She gave me good <strong>advise</strong>.</div>
-<div class="ex-hd" style="margin-top:.5rem">Practice / Practise</div>
-<div class="ex-row"><span class="r">✓</span> The <strong>practice</strong> session starts at 4pm. (noun)</div>
-<div class="ex-row"><span class="r">✓</span> Students should <strong>practise</strong> daily. (verb)</div>
-<div class="ex-row"><span class="w">✗</span> Students should <strong>practice</strong> daily.</div>
-<div class="ex-hd" style="margin-top:.5rem">Licence / License</div>
-<div class="ex-row"><span class="r">✓</span> Apply for a driver's <strong>licence</strong>. (noun)</div>
-<div class="ex-row"><span class="r">✓</span> The council will <strong>license</strong> the venue. (verb)</div>
-</div></div></div>
-<div class="sec-sub">3. The i Before e Rule</div>
-<div class="g2">
-<div class="rc rc-spell"><h3>✅ Rule: ie when sound is "ee"</h3><div class="ex">
-<div class="ex-row"><span class="r">believe, achieve, grief, niece, yield</span></div>
-<div class="ex-row"><span class="r">field, shield, piece, relief, hygiene</span></div>
-<div class="ex-row"><span class="r">mischief, grievance, species</span></div>
+<div class="sec-title"><span class="tag t-spell">📝 Spelling</span> Australian Spelling — All Rules with 10 Examples Each</div>
+<div class="call call-purple">📌 <strong>LANTITE Spelling:</strong> ~22 questions. You must use Australian English. Types: (1) Select the correct spelling from 4 options. (2) Read a sentence — correct the error or type N if no error. (3) Identify the misspelled word.</div>
+
+<!-- RULE 1 -->
+<div class="rule-card rc-spell">
+<div class="rule-header"><div class="rule-num">Rule 1</div><div class="rule-title">Australian vs American — -our, -re, -ise, -yse, double-l</div></div>
+<div class="rule-body">
+<div class="rule-explain">
+<strong>Australian English ALWAYS uses:</strong>
+<ul style="margin:.5rem 0 0 1.2rem;line-height:2">
+<li><strong>-our</strong> (NOT -or): colour, honour, behaviour, neighbour, flavour, humour, labour</li>
+<li><strong>-re</strong> (NOT -er): centre, theatre, litre, metre, fibre, calibre</li>
+<li><strong>-ise</strong> (NOT -ize): organise, recognise, realise, emphasise, specialise, apologise, criticise</li>
+<li><strong>-yse</strong> (NOT -yze): analyse, paralyse — NO exceptions ever</li>
+<li><strong>double-l</strong> before suffix: travelling, cancelled, labelled, modelling, signalling</li>
+<li><strong>program</strong> (NOT programme) — Macquarie preferred for ALL contexts</li>
+</ul>
+</div>
+<div class="rule-eg-title">📌 10 Examples — ❌ Wrong then ✅ Correct with explanation</div>
+
+<div class="rule-eg wrong">❌ "The school <u>color</u> scheme was updated." — WRONG: -or is American. Australian = colour</div>
+<div class="rule-eg right">✅ "The school <u>colour</u> scheme was updated." — CORRECT: -our ending. (Also: honour, behaviour, favour, humour)</div>
+
+<div class="rule-eg wrong">❌ "Please go to the learning <u>center</u> for your assessment." — WRONG: -er is American. Australian = centre</div>
+<div class="rule-eg right">✅ "Please go to the learning <u>centre</u> for your assessment." — CORRECT: -re ending. (Also: theatre, litre, metre)</div>
+
+<div class="rule-eg wrong">❌ "We need to <u>organize</u> the curriculum carefully." — WRONG: -ize is American. Australian = organise</div>
+<div class="rule-eg right">✅ "We need to <u>organise</u> the curriculum carefully." — CORRECT: always -ise. (Also: recognise, realise, emphasise)</div>
+
+<div class="rule-eg wrong">❌ "She will <u>analyze</u> the results next week." — WRONG: -yze is American. Australian = analyse</div>
+<div class="rule-eg right">✅ "She will <u>analyse</u> the results next week." — CORRECT: always -yse. (Also: paralyse)</div>
+
+<div class="rule-eg wrong">❌ "The team was <u>traveling</u> interstate for the carnival." — WRONG: single l is American. Australian doubles final -l</div>
+<div class="rule-eg right">✅ "The team was <u>travelling</u> interstate for the carnival." — CORRECT: double l. (Also: cancelled, labelled, modelling)</div>
+
+<div class="rule-eg wrong">❌ "Students like using the computer <u>programme</u>." — WRONG for LANTITE: programme is secondary variant</div>
+<div class="rule-eg right">✅ "Students like using the computer <u>program</u>." — CORRECT: Macquarie Dictionary preferred form for all contexts</div>
+
+<div class="rule-eg wrong">❌ "Good <u>behavior</u> is expected on all excursions." — WRONG: American spelling</div>
+<div class="rule-eg right">✅ "Good <u>behaviour</u> is expected on all excursions." — CORRECT: -our ending</div>
+
+<div class="rule-eg wrong">❌ "The school <u>theater</u> was renovated last year." — WRONG: American -er ending</div>
+<div class="rule-eg right">✅ "The school <u>theatre</u> was renovated last year." — CORRECT: Australian -re ending</div>
+
+<div class="rule-eg wrong">❌ "Please <u>recognize</u> the efforts of all students." — WRONG: -ize is American</div>
+<div class="rule-eg right">✅ "Please <u>recognise</u> the efforts of all students." — CORRECT: -ise ending always</div>
+
+<div class="rule-eg wrong">❌ "The meeting was <u>canceled</u> due to wet weather." — WRONG: single l is American</div>
+<div class="rule-eg right">✅ "The meeting was <u>cancelled</u> due to wet weather." — CORRECT: double l in Australian English</div>
+
+<div class="rule-tip">💡 One rule covers all: Australia keeps the U (colour), reverses -er (centre), uses S not Z (organise), uses S not Z in -yse (analyse), always doubles -l (travelling).</div>
 </div></div>
-<div class="rc rc-spell"><h3>⚡ Exception: ei AFTER C</h3><div class="ex">
-<div class="ex-row"><span class="r">receive, deceive, perceive, conceive</span></div>
-<div class="ex-row"><span class="r">ceiling, receipt (+ silent p!)</span></div>
-</div><div class="rc rc-spell" style="margin-top:.5rem;padding:.5rem"><h3 style="font-size:13px">🚨 True exceptions (memorise)</h3><p style="font-size:12px">seize, weird, caffeine, protein, either, neither, forfeit, height, weight, vein, reign</p></div></div>
-</div>
-<div class="sec-sub">4. Complete Homophone Reference</div>
-<div class="tbl"><table><thead><tr><th>Word</th><th>Meaning</th><th>Confusable</th><th>Meaning</th><th>Memory Trick</th></tr></thead><tbody>
-<tr><td><strong>there</strong></td><td>a place / "there is"</td><td><strong>their</strong></td><td>belonging to them</td><td><em>their</em> = has "heir" — heirs own things</td></tr>
-<tr><td><strong>they're</strong></td><td>they are</td><td><strong>there/their</strong></td><td>—</td><td>Expand: they + are</td></tr>
-<tr><td><strong>it's</strong></td><td>it is / it has</td><td><strong>its</strong></td><td>belonging to it</td><td>Expand test: "it is cage" ✗ → use <em>its</em></td></tr>
-<tr><td><strong>affect</strong></td><td>to influence (verb)</td><td><strong>effect</strong></td><td>a result (noun)</td><td>AAEE: Affect=Action; Effect=End result</td></tr>
-<tr><td><strong>accept</strong></td><td>to receive / agree to</td><td><strong>except</strong></td><td>excluding</td><td>EXcept EXcludes</td></tr>
-<tr><td><strong>stationary</strong></td><td>not moving</td><td><strong>stationery</strong></td><td>writing materials</td><td>stationERy = papER</td></tr>
-<tr><td><strong>principal</strong></td><td>head / most important</td><td><strong>principle</strong></td><td>a rule or belief</td><td>your principAL is your pAL</td></tr>
-<tr><td><strong>discrete</strong></td><td>separate, distinct</td><td><strong>discreet</strong></td><td>tactful, careful</td><td>discrEEt — two E's hiding</td></tr>
-<tr><td><strong>fewer</strong></td><td>countable nouns</td><td><strong>less</strong></td><td>uncountable nouns</td><td>Fewer friends (count them); Less time</td></tr>
-<tr><td><strong>imply</strong></td><td>speaker suggests</td><td><strong>infer</strong></td><td>listener concludes</td><td>Writer implies → Reader infers</td></tr>
-<tr><td><strong>practice</strong></td><td>session/habit (noun)</td><td><strong>practise</strong></td><td>to do repeatedly (verb)</td><td>NouN→praCtiCe; Verb→praCtiSe</td></tr>
-<tr><td><strong>weather</strong></td><td>atmospheric conditions</td><td><strong>whether</strong></td><td>if / either…or</td><td>w-eat-her — eat outside in good weather</td></tr>
-<tr><td><strong>past</strong></td><td>gone by; beyond</td><td><strong>passed</strong></td><td>past tense of pass</td><td>passed is always a verb form</td></tr>
-<tr><td><strong>led</strong></td><td>past tense of lead</td><td><strong>lead</strong></td><td>metal; present tense</td><td>She led the team yesterday</td></tr>
-<tr><td><strong>altogether</strong></td><td>completely, in total</td><td><strong>all together</strong></td><td>everyone in one place</td><td>"All together now!" = everyone join in</td></tr>
+
+<!-- RULE 2 -->
+<div class="rule-card rc-spell">
+<div class="rule-header"><div class="rule-num">Rule 2</div><div class="rule-title">Noun vs Verb Pairs — C = Noun, S = Verb (Most Tested)</div></div>
+<div class="rule-body">
+<div class="rule-explain">
+<strong>The Rule:</strong> In Australian English, the C-spelling is the NOUN and the S-spelling is the VERB. This appears in EVERY LANTITE paper.<br><br>
+<strong>How to identify:</strong> If the word follows a/an/the/some/good/useful → NOUN (C). If the word follows to/will/should/can/must → VERB (S).
+<div class="rule-table-wrap"><table class="rule-tbl"><thead><tr><th>Noun (C) ✅</th><th>Verb (S) ✅</th></tr></thead><tbody>
+<tr><td>advice — some useful <strong>advice</strong></td><td>advise — I will <strong>advise</strong> you</td></tr>
+<tr><td>practice — a <strong>practice</strong> session</td><td>practise — students should <strong>practise</strong></td></tr>
+<tr><td>licence — a driver's <strong>licence</strong></td><td>license — to <strong>license</strong> a venue</td></tr>
+<tr><td>device — an electronic <strong>device</strong></td><td>devise — to <strong>devise</strong> a plan</td></tr>
+<tr><td>prophecy — a <strong>prophecy</strong></td><td>prophesy — to <strong>prophesy</strong></td></tr>
 </tbody></table></div>
-<div class="sec-sub">5. Doubling Rules + Common Misspellings</div>
-<div class="g3">
-<div class="rc rc-spell"><h3>📏 Double when stressed final syllable</h3><ul>
-<li>occur → <strong>occurred</strong> (oc-CURR)</li><li>commit → <strong>committed</strong></li><li>begin → <strong>beginning</strong></li><li>refer → <strong>referring</strong></li><li>panic → <strong>panicked</strong> (add k)</li></ul><div class="mem"><strong>🧠</strong>Stress on last syllable → double. Stress on first → don't.</div></div>
-<div class="rc rc-spell"><h3>🔴 Common doubles</h3><ul>
-<li><strong>accommodate</strong> — 2c, 2m</li><li><strong>committee</strong> — 2m, 2t, 2e</li><li><strong>necessary</strong> — 1c, 2s</li><li><strong>occurrence</strong> — 2c, 2r</li><li><strong>possession</strong> — 2s twice</li></ul></div>
-<div class="rc rc-spell"><h3>🔵 Silent letters</h3><ul>
-<li><strong>discipline</strong> — silent c</li><li><strong>receipt</strong> — silent p</li><li><strong>psychologist</strong> — silent p</li><li><strong>conscience</strong> — silent c</li><li><strong>Wednesday</strong> — silent d</li></ul></div>
-<div class="rc rc-spell"><h3>🟢 Often wrong</h3><ul>
-<li><strong>privilege</strong> — no d! priv-i-lege</li><li><strong>consensus</strong> — con-SEN-sus</li><li><strong>supersede</strong> — only -sede word</li><li><strong>separate</strong> — sep-A-R-A-te</li><li><strong>apparent</strong> — 2p, -ent</li></ul></div>
-<div class="rc rc-spell"><h3>🟡 -ant vs -ent</h3><ul>
-<li><strong>relevant</strong> — -ant</li><li><strong>independent</strong> — -ent</li><li><strong>consistent</strong> — -ent</li><li><strong>attendance</strong> — -ance</li><li><strong>occurrence</strong> — -ence</li></ul></div>
-<div class="rc rc-mem"><h3>🧠 Memory tricks</h3><ul>
-<li><strong>necessary</strong> — 1 Collar, 2 Socks</li><li><strong>separate</strong> — sep-A-RAT-e</li><li><strong>stationery</strong> — stationERy=papER</li><li><strong>committee</strong> — coMMiTTEE</li><li><strong>receive</strong> — after C, use EI</li></ul></div>
 </div>
+<div class="rule-eg-title">📌 10 Examples</div>
+
+<div class="rule-eg wrong">❌ "She gave me some useful <u>advise</u> about the assignment." — WRONG: "some useful ___" needs NOUN → advice (C)</div>
+<div class="rule-eg right">✅ "She gave me some useful <u>advice</u> about the assignment." — CORRECT: noun after "useful" → C spelling</div>
+
+<div class="rule-eg wrong">❌ "Students should <u>practice</u> reading every evening." — WRONG: "should ___" needs VERB → practise (S)</div>
+<div class="rule-eg right">✅ "Students should <u>practise</u> reading every evening." — CORRECT: verb after modal "should" → S spelling</div>
+
+<div class="rule-eg wrong">❌ "You need a current driver's <u>license</u>." — WRONG: "a driver's ___" needs NOUN → licence (C)</div>
+<div class="rule-eg right">✅ "You need a current driver's <u>licence</u>." — CORRECT: noun after "a" → C spelling</div>
+
+<div class="rule-eg wrong">❌ "The doctor's <u>practise</u> is located near the school." — WRONG: "The doctor's ___" needs NOUN → practice (C)</div>
+<div class="rule-eg right">✅ "The doctor's <u>practice</u> is located near the school." — CORRECT: noun (a business) → C spelling</div>
+
+<div class="rule-eg wrong">❌ "It is not my place to <u>advice</u> you on that matter." — WRONG: "to ___" needs VERB → advise (S)</div>
+<div class="rule-eg right">✅ "It is not my place to <u>advise</u> you on that matter." — CORRECT: verb after "to" → S spelling</div>
+
+<div class="rule-eg wrong">❌ "The council will <u>licence</u> the new food vendor." — WRONG: "will ___" needs VERB → license (S)</div>
+<div class="rule-eg right">✅ "The council will <u>license</u> the new food vendor." — CORRECT: verb after "will" → S spelling</div>
+
+<div class="rule-eg wrong">❌ "Can you <u>device</u> a strategy for the class?" — WRONG: "can ___" needs VERB → devise (S)</div>
+<div class="rule-eg right">✅ "Can you <u>devise</u> a strategy for the class?" — CORRECT: verb after "can" → S spelling</div>
+
+<div class="rule-eg wrong">❌ "Her daily <u>practise</u> improved her results significantly." — WRONG: "Her daily ___" needs NOUN → practice (C)</div>
+<div class="rule-eg right">✅ "Her daily <u>practice</u> improved her results significantly." — CORRECT: noun → C spelling</div>
+
+<div class="rule-eg wrong">❌ "All teachers must <u>practise</u> their professional learning." — This time VERB after "must" is correct!</div>
+<div class="rule-eg right">✅ "All teachers must <u>practise</u> their professional learning." — CORRECT: verb after "must" → S spelling ✅</div>
+
+<div class="rule-eg wrong">❌ "The new <u>advise</u> from the department is confusing." — WRONG: "The new ___" needs NOUN → advice (C)</div>
+<div class="rule-eg right">✅ "The new <u>advice</u> from the department is confusing." — CORRECT: noun after "The new" → C spelling</div>
+
+<div class="rule-tip">💡 Memory: <strong>N</strong>ou<strong>N</strong> uses advi<strong>C</strong>e (both have different letters). <strong>V</strong>erb uses advi<strong>S</strong>e. Quick test: can you put "a" or "the" in front? → noun → C. Can you put "to" or "will" in front? → verb → S.</div>
+</div></div>
+
+<!-- RULE 3 -->
+<div class="rule-card rc-spell">
+<div class="rule-header"><div class="rule-num">Rule 3</div><div class="rule-title">i Before e — Rule and Exceptions</div></div>
+<div class="rule-body">
+<div class="rule-explain"><strong>Write ie</strong> when the sound is "ee" — <strong>EXCEPT after C</strong>, write ei. Several words are exceptions — must memorise.<br>
+<strong>Exceptions (always ei even without C):</strong> seize, weird, caffeine, protein, either, neither, height, weight, forfeit, vein, reign, leisure</div>
+<div class="rule-eg-title">📌 10 Examples</div>
+
+<div class="rule-eg wrong">❌ "I <u>beleive</u> the results are correct." — WRONG: no C before it → i before e → believe</div>
+<div class="rule-eg right">✅ "I <u>believe</u> the results are correct." — CORRECT: ie (no C before) → believe</div>
+
+<div class="rule-eg wrong">❌ "She will <u>recieve</u> her results next week." — WRONG: after C → ei → receive</div>
+<div class="rule-eg right">✅ "She will <u>receive</u> her results next week." — CORRECT: C before → ei → receive</div>
+
+<div class="rule-eg wrong">❌ "Please find the enclosed <u>reciept</u>." — WRONG: after C → ei, also silent p → receipt</div>
+<div class="rule-eg right">✅ "Please find the enclosed <u>receipt</u>." — CORRECT: C before → ei + silent p from Latin</div>
+
+<div class="rule-eg wrong">❌ "That answer was quite <u>wierd</u>." — WRONG: exception word — must memorise</div>
+<div class="rule-eg right">✅ "That answer was quite <u>weird</u>." — CORRECT: exception — e before i (no C, but still ei)</div>
+
+<div class="rule-eg wrong">❌ "The students were asked to <u>acheive</u> their personal best." — WRONG: no C → ie → achieve</div>
+<div class="rule-eg right">✅ "The students were asked to <u>achieve</u> their personal best." — CORRECT: no C → ie</div>
+
+<div class="rule-eg wrong">❌ "She felt great <u>releif</u> after submitting her work." — WRONG: no C → ie → relief</div>
+<div class="rule-eg right">✅ "She felt great <u>relief</u> after submitting her work." — CORRECT: no C → ie</div>
+
+<div class="rule-eg wrong">❌ "The ceiling was <u>concieved</u> by a famous architect." — WRONG: after C → ei → conceived</div>
+<div class="rule-eg right">✅ "The ceiling was <u>conceived</u> by a famous architect." — CORRECT: C before → ei</div>
+
+<div class="rule-eg wrong">❌ "The protein content of the meal was measured." ← This is actually CORRECT! Protein = exception word (ei without C)</div>
+<div class="rule-eg right">✅ "<u>Protein</u>" — CORRECT: exception word. Must memorise: protein, caffeine, seize, weird, either, neither, height, weight all use ei without C.</div>
+
+<div class="rule-eg wrong">❌ "The students showed <u>greif</u> when the pet died." — WRONG: no C → ie → grief</div>
+<div class="rule-eg right">✅ "The students showed <u>grief</u> when the pet died." — CORRECT: no C → ie</div>
+
+<div class="rule-eg wrong">❌ "She could <u>percieve</u> the tension in the room." — WRONG: C before → but wrong order → perceive (ei after C)</div>
+<div class="rule-eg right">✅ "She could <u>perceive</u> the tension in the room." — CORRECT: C before → ei → perceive</div>
+</div></div>
+
+<!-- RULE 4 -->
+<div class="rule-card rc-spell">
+<div class="rule-header"><div class="rule-num">Rule 4</div><div class="rule-title">Must-Know LANTITE Spelling Words</div></div>
+<div class="rule-body">
+<div class="rule-explain"><strong>These 18 words appear frequently in LANTITE passages and are the most commonly misspelled. Learn the memory trick for each.</strong>
+<div class="rule-table-wrap"><table class="rule-tbl"><thead><tr><th>Correct ✅</th><th>Common Error ❌</th><th>Memory Trick</th></tr></thead><tbody>
+<tr><td>necessary</td><td>neccessary</td><td>1 Collar, 2 Socks = 1c, 2s</td></tr>
+<tr><td>accommodation</td><td>accomodation</td><td>2c, 2m: ac-COM-MO-dation</td></tr>
+<tr><td>committee</td><td>commitee</td><td>2m, 2t, 2e: com-MIT-TEE</td></tr>
+<tr><td>privilege</td><td>priviledge</td><td>No d! priv-i-LEGE</td></tr>
+<tr><td>definitely</td><td>definately</td><td>def-in-ITE-ly (finite is inside)</td></tr>
+<tr><td>separate</td><td>seperate</td><td>sep-A-RAT-e (a RAT inside)</td></tr>
+<tr><td>occurred</td><td>occured</td><td>Double c AND double r</td></tr>
+<tr><td>disappoint</td><td>dissapoint</td><td>dis + appoint = disappoint (1s, 2p)</td></tr>
+<tr><td>mitigate</td><td>mitagate</td><td>mit-i-GATE (not mitagate)</td></tr>
+<tr><td>acquiesce</td><td>aquiesce</td><td>unusual a-C-Q cluster</td></tr>
+<tr><td>sincerely</td><td>sincerly</td><td>sincere + ly (keep the e)</td></tr>
+<tr><td>conscientious</td><td>concientious</td><td>con-SCI-entious (science inside)</td></tr>
+<tr><td>supersede</td><td>supercede</td><td>Only English word ending -sede</td></tr>
+<tr><td>consensus</td><td>concensus</td><td>con-SEN-sus (census inside)</td></tr>
+<tr><td>piqued</td><td>peaked</td><td>pique = arouse (French)</td></tr>
+<tr><td>leisurely</td><td>leisurly</td><td>leisure + ly (keep the e)</td></tr>
+<tr><td>fundamentally</td><td>fundimentally</td><td>fund-A-mentally (not fundi)</td></tr>
+<tr><td>beautifully</td><td>beutifully</td><td>b-e-a-u-t-i-f-u-l (vowel order)</td></tr>
+</tbody></table></div>
+</div>
+<div class="rule-eg-title">📌 10 LANTITE-style sentence examples</div>
+
+<div class="rule-eg wrong">❌ "It is <u>definately</u> necessary to submit the form by Friday." — WRONG: definately has an "a" that doesn't exist</div>
+<div class="rule-eg right">✅ "It is <u>definitely</u> necessary to submit the form by Friday." — CORRECT: def-in-ITE-ly. The word "finite" is hidden inside.</div>
+
+<div class="rule-eg wrong">❌ "The <u>accomodation</u> for the excursion has been booked." — WRONG: missing second m</div>
+<div class="rule-eg right">✅ "The <u>accommodation</u> for the excursion has been booked." — CORRECT: 2c, 2m: ac-COM-MO-dation</div>
+
+<div class="rule-eg wrong">❌ "Access <u>priveliges</u> were removed as a consequence." — WRONG: no d, wrong vowels</div>
+<div class="rule-eg right">✅ "Access <u>privileges</u> were removed as a consequence." — CORRECT: priv-i-LEGE-s (no d anywhere)</div>
+
+<div class="rule-eg wrong">❌ "The incident <u>ocurred</u> during the afternoon session." — WRONG: needs double c AND double r</div>
+<div class="rule-eg right">✅ "The incident <u>occurred</u> during the afternoon session." — CORRECT: double c + double r: oc-CURR-ed</div>
+
+<div class="rule-eg wrong">❌ "The committee was asked to reach a <u>concensus</u>." — WRONG: con + census = consensus, not concensus</div>
+<div class="rule-eg right">✅ "The committee was asked to reach a <u>consensus</u>." — CORRECT: census is hidden inside: con-SEN-sus</div>
+
+<div class="rule-eg wrong">❌ "The performance has <u>peaked</u> my interest in theatre." — WRONG: peaked = reached highest point. Wrong word.</div>
+<div class="rule-eg right">✅ "The performance has <u>piqued</u> my interest in theatre." — CORRECT: piqued = aroused/stimulated. From French "piquer."</div>
+
+<div class="rule-eg wrong">❌ "The staff refused to <u>aquiesce</u> to the changes." — WRONG: missing c in the unusual cqu cluster</div>
+<div class="rule-eg right">✅ "The staff refused to <u>acquiesce</u> to the changes." — CORRECT: a-c-q-u-i-e-s-c-e. Unusual but correct.</div>
+
+<div class="rule-eg wrong">❌ "The pace of improvements <u>are</u> constantly increasing." — This is actually a GRAMMAR error not spelling — the subject is "pace" (singular) → is</div>
+<div class="rule-eg right">✅ "Please proceed in a <u>leisurely</u> fashion." — CORRECT: lei-SURE-ly. Keep the e from leisure when adding -ly.</div>
+
+<div class="rule-eg wrong">❌ "It is <u>fundimentally</u> wrong to ignore student wellbeing." — WRONG: fund-i-mentally has wrong vowel (i not a)</div>
+<div class="rule-eg right">✅ "It is <u>fundamentally</u> wrong to ignore student wellbeing." — CORRECT: fund-A-mental + ly = fundamentally</div>
+
+<div class="rule-eg wrong">❌ "The excursion was <u>beutifully</u> organised by the coordinator." — WRONG: vowel order wrong</div>
+<div class="rule-eg right">✅ "The excursion was <u>beautifully</u> organised by the coordinator." — CORRECT: b-E-A-U-tifully. The vowels go e-a-u.</div>
+</div></div>
+
+<!-- RULE 5 -->
+<div class="rule-card rc-spell">
+<div class="rule-header"><div class="rule-num">Rule 5</div><div class="rule-title">Homophones — Same Sound, Different Meaning (10 Key Pairs)</div></div>
+<div class="rule-body">
+<div class="rule-explain"><strong>These words sound identical but have different spellings and meanings. The LANTITE tests these in every paper.</strong>
+<div class="rule-table-wrap"><table class="rule-tbl"><thead><tr><th>Word</th><th>Meaning / Use</th><th>Test / Trick</th></tr></thead><tbody>
+<tr><td><strong>affect</strong> (verb)</td><td>to influence: noise <strong>affects</strong> learning</td><td>Affect = Action (verb)</td></tr>
+<tr><td><strong>effect</strong> (noun)</td><td>a result: the <strong>effect</strong> was immediate</td><td>Effect = End result (noun)</td></tr>
+<tr><td><strong>it's</strong></td><td>it is / it has</td><td>Expand: "it is..." — fits → it's</td></tr>
+<tr><td><strong>its</strong></td><td>belonging to it</td><td>"it is..." doesn't fit → its</td></tr>
+<tr><td><strong>stationary</strong></td><td>not moving: a <strong>stationary</strong> car</td><td>stationARy = stAy still</td></tr>
+<tr><td><strong>stationery</strong></td><td>writing materials: paper, pens</td><td>stationERy = papER</td></tr>
+<tr><td><strong>principal</strong></td><td>head of school; main</td><td>principAL = your pAL</td></tr>
+<tr><td><strong>principle</strong></td><td>a rule or belief</td><td>principlE = a rulE</td></tr>
+<tr><td><strong>discrete</strong></td><td>separate, distinct</td><td>discret<strong>E</strong> = sEparatE</td></tr>
+<tr><td><strong>discreet</strong></td><td>tactful, careful</td><td>discrEEt — two e's hiding quietly</td></tr>
+</tbody></table></div>
+</div>
+<div class="rule-eg-title">📌 10 Examples</div>
+
+<div class="rule-eg wrong">❌ "The noise can <u>effect</u> a student's concentration." — WRONG: need a verb after "can" → affect (verb = to influence)</div>
+<div class="rule-eg right">✅ "The noise can <u>affect</u> a student's concentration." — CORRECT: verb after "can" → affect</div>
+
+<div class="rule-eg wrong">❌ "The <u>affect</u> of the new policy was immediately positive." — WRONG: "The ___" needs a noun → effect (noun = result)</div>
+<div class="rule-eg right">✅ "The <u>effect</u> of the new policy was immediately positive." — CORRECT: noun after "The" → effect</div>
+
+<div class="rule-eg wrong">❌ "<u>Its</u> important that students arrive by 8:30 am." — WRONG: "It is important" ✅ fits → needs apostrophe → it's</div>
+<div class="rule-eg right">✅ "<u>It's</u> important that students arrive by 8:30 am." — CORRECT: it's = it is</div>
+
+<div class="rule-eg wrong">❌ "The school updated <u>it's</u> policy on mobile phones." — WRONG: "the school updated it is policy" ✗ → possession → its</div>
+<div class="rule-eg right">✅ "The school updated <u>its</u> policy on mobile phones." — CORRECT: its = belonging to it (no apostrophe)</div>
+
+<div class="rule-eg wrong">❌ "Please collect the <u>stationary</u> from the supply room." — WRONG: collecting writing materials → stationERy (papER)</div>
+<div class="rule-eg right">✅ "Please collect the <u>stationery</u> from the supply room." — CORRECT: writing materials = stationERy</div>
+
+<div class="rule-eg wrong">❌ "The vehicle remained <u>stationery</u> for over an hour." — WRONG: not moving → stationARy (stAy)</div>
+<div class="rule-eg right">✅ "The vehicle remained <u>stationary</u> for over an hour." — CORRECT: not moving = stationARy</div>
+
+<div class="rule-eg wrong">❌ "The school <u>principle</u> addressed the assembly." — WRONG: head of school → principAL (your pAL)</div>
+<div class="rule-eg right">✅ "The school <u>principal</u> addressed the assembly." — CORRECT: head of school = principAL</div>
+
+<div class="rule-eg wrong">❌ "Honesty is the most important <u>principal</u> in teaching." — WRONG: a rule/belief → principlE (a rulE)</div>
+<div class="rule-eg right">✅ "Honesty is the most important <u>principle</u> in teaching." — CORRECT: a rule = principlE</div>
+
+<div class="rule-eg wrong">❌ "Grammar is taught in three <u>discreet</u> sessions each week." — WRONG: separate/distinct → discrete (discret<strong>E</strong> = sEparatE)</div>
+<div class="rule-eg right">✅ "Grammar is taught in three <u>discrete</u> sessions each week." — CORRECT: separate/distinct = discrete</div>
+
+<div class="rule-eg wrong">❌ "The teacher handled the sensitive matter in a <u>discrete</u> manner." — WRONG: tactful → discrEEt (two e's hiding quietly)</div>
+<div class="rule-eg right">✅ "The teacher handled the sensitive matter in a <u>discreet</u> manner." — CORRECT: tactful = discrEEt</div>
+</div></div>
+
+<!-- SPELLING PRACTICE QUESTIONS -->
+<div class="sec-sub" style="margin-top:1.5rem">✏️ Spelling Practice — 10 LANTITE-Style Questions</div>
+<div class="call call-purple">Click your answer to see explanations for ALL options — not just the correct one.</div>
+<div id="spell-pqs"></div>
 </div>
 
-<!-- PUNCTUATION PAGE -->
 <div id="page-punctuation" class="page">
-<div class="sec-title"><span class="tag t-punct">Punctuation</span> Complete Punctuation Rules — All Types with Examples</div>
-<div class="sec-sub">1. Apostrophes</div>
-<div class="g2">
-<div class="rc rc-punct"><h3>📌 Contraction Apostrophe</h3><p>Marks where letters are MISSING.</p><div class="ex"><div class="ex-hd">8 Examples ✓</div>
-<div class="ex-row"><span class="r">✓</span> <strong>It's</strong> important to arrive on time. (= It is)</div>
-<div class="ex-row"><span class="r">✓</span> <strong>They're</strong> going on the excursion. (= They are)</div>
-<div class="ex-row"><span class="r">✓</span> <strong>You're</strong> doing very well. (= You are)</div>
-<div class="ex-row"><span class="r">✓</span> <strong>Who's</strong> coming to the meeting? (= Who is)</div>
-<div class="ex-row"><span class="r">✓</span> <strong>We're</strong> pleased with the results.</div>
-<div class="ex-row"><span class="r">✓</span> She <strong>couldn't</strong> attend the session.</div>
-<div class="ex-row"><span class="r">✓</span> I <strong>should've</strong> submitted earlier. (= should have)</div>
-<div class="ex-row"><span class="w">✗</span> <strong>Its</strong> important to arrive. (missing apostrophe)</div>
-</div><div class="mem"><strong>🧠 Test</strong>Expand the word. "it + is" fits → use it's. Doesn't fit → use its.</div></div>
-<div class="rc rc-punct"><h3>📌 Possession Apostrophe</h3><p>Singular: add 's &nbsp; Plural ending in s: add ' after s &nbsp; Irregular plural: add 's</p><div class="ex"><div class="ex-hd">8 Examples ✓</div>
-<div class="ex-row"><span class="r">✓</span> The <strong>teacher's</strong> desk (one teacher)</div>
-<div class="ex-row"><span class="r">✓</span> The <strong>teachers'</strong> staffroom (multiple teachers)</div>
-<div class="ex-row"><span class="r">✓</span> The <strong>school's</strong> policy (one school)</div>
-<div class="ex-row"><span class="r">✓</span> The <strong>students'</strong> essays (multiple students)</div>
-<div class="ex-row"><span class="r">✓</span> The <strong>children's</strong> playground (irregular plural)</div>
-<div class="ex-row"><span class="r">✓</span> <strong>James's</strong> report OR <strong>James'</strong> report (both acceptable)</div>
-<div class="ex-row"><span class="w">✗</span> The <strong>school</strong>s policy (missing apostrophe)</div>
-<div class="ex-row"><span class="w">✗</span> The <strong>student's</strong> essays (wrong — multiple students)</div>
-</div><div class="call call-red" style="margin-top:.5rem">🚫 NO apostrophe for possessive pronouns: its, whose, their, ours, yours, hers, his</div></div>
-</div>
-<div class="rc rc-punct" style="margin-bottom:1.5rem"><h3>🚫 NEVER Use Apostrophe for Plurals</h3><div class="g2">
-<div class="ex"><div class="ex-hd">Wrong ✗</div>
-<div class="ex-row"><span class="w">✗</span> The 1990's were significant.</div>
-<div class="ex-row"><span class="w">✗</span> Three teacher's attended.</div>
-<div class="ex-row"><span class="w">✗</span> Two CD's are missing.</div>
-<div class="ex-row"><span class="w">✗</span> All MP's voted yes.</div>
-</div>
-<div class="ex"><div class="ex-hd">Correct ✓</div>
-<div class="ex-row"><span class="r">✓</span> The <strong>1990s</strong> were significant.</div>
-<div class="ex-row"><span class="r">✓</span> Three <strong>teachers</strong> attended.</div>
-<div class="ex-row"><span class="r">✓</span> Two <strong>CDs</strong> are missing.</div>
-<div class="ex-row"><span class="r">✓</span> All <strong>MPs</strong> voted yes.</div>
-</div></div></div>
-<div class="sec-sub">2. Commas</div>
-<div class="g2">
-<div class="rc rc-punct"><h3>📌 After Introductory Phrase</h3><div class="ex"><div class="ex-hd">6 Examples</div>
-<div class="ex-row"><span class="r">✓</span> <strong>Before the exam,</strong> students should revise.</div>
-<div class="ex-row"><span class="r">✓</span> <strong>In the morning,</strong> pupils may use the library.</div>
-<div class="ex-row"><span class="r">✓</span> <strong>However,</strong> the results were positive.</div>
-<div class="ex-row"><span class="r">✓</span> <strong>During the inspection,</strong> staff were observed teaching.</div>
-<div class="ex-row"><span class="r">✓</span> <strong>After the bell rang,</strong> students returned to class.</div>
-<div class="ex-row"><span class="w">✗</span> Before the exam students should revise. (missing comma)</div>
-</div></div>
-<div class="rc rc-punct"><h3>📌 Non-Restrictive Clause (both sides)</h3><div class="ex"><div class="ex-hd">6 Examples</div>
-<div class="ex-row"><span class="r">✓</span> The report<strong>, which was submitted late,</strong> received a penalty.</div>
-<div class="ex-row"><span class="r">✓</span> Mr Smith<strong>, who arrived first,</strong> opened the meeting.</div>
-<div class="ex-row"><span class="r">✓</span> The policy<strong>, revised in 2023,</strong> covers all year groups.</div>
-<div class="ex-row"><span class="r">✓</span> Jenna Jones<strong>, who is head girl,</strong> won the prize.</div>
-<div class="ex-row"><span class="w">✗</span> The report which was submitted late received a penalty.</div>
-<div class="ex-row"><span class="w">✗</span> The report, which was submitted late received a penalty. (only one comma)</div>
-</div><div class="mem"><strong>🧠 Test</strong>Remove the clause. Still makes sense → non-restrictive → use commas.</div></div>
-</div>
-<div class="g2">
-<div class="rc rc-punct"><h3>📌 Comma Splice — Major Error</h3><div class="ex"><div class="ex-hd">Wrong ✗ → Correct ✓</div>
-<div class="ex-row"><span class="w">✗</span> Students studied hard, they all passed.</div>
-<div class="ex-row"><span class="r">✓</span> Students studied hard<strong>; they</strong> all passed.</div>
-<div class="ex-row"><span class="r">✓</span> Students studied hard<strong>, and they</strong> all passed.</div>
-<div class="ex-row"><span class="r">✓</span> Students studied hard<strong>. They</strong> all passed.</div>
-<div class="ex-row"><span class="w">✗</span> The lesson was difficult, the students persevered.</div>
-<div class="ex-row"><span class="r">✓</span> The lesson was difficult<strong>; however, the students</strong> persevered.</div>
-</div></div>
-<div class="rc rc-punct"><h3>📌 Coordinating Conjunctions (FANBOYS)</h3><div class="ex"><div class="ex-hd">6 Examples</div>
-<div class="ex-row"><span class="r">✓</span> She was tired<strong>, but</strong> she continued marking.</div>
-<div class="ex-row"><span class="r">✓</span> He revised thoroughly<strong>, so</strong> he felt confident.</div>
-<div class="ex-row"><span class="r">✓</span> We can meet Tuesday<strong>, or</strong> we can meet Thursday.</div>
-<div class="ex-row"><span class="r">✓</span> The results were poor<strong>, yet</strong> the students improved.</div>
-<div class="ex-row"><span class="w">✗</span> She was tired but she continued marking. (missing comma)</div>
-</div></div>
-</div>
-<div class="sec-sub">3. Semicolons and Colons</div>
-<div class="g2">
-<div class="rc rc-punct"><h3>📌 Semicolon</h3><div class="ex"><div class="ex-hd">6 Examples ✓</div>
-<div class="ex-row"><span class="r">✓</span> The task was challenging<strong>;</strong> the students excelled.</div>
-<div class="ex-row"><span class="r">✓</span> She studied hard<strong>; however,</strong> she still struggled.</div>
-<div class="ex-row"><span class="r">✓</span> Results were outstanding<strong>; therefore,</strong> the team celebrated.</div>
-<div class="ex-row"><span class="r">✓</span> The principal arrived<strong>; moreover,</strong> the governor attended.</div>
-<div class="ex-row"><span class="w">✗</span> Three teachers attended; Ms Lee, Mr Wong, Dr Patel. (use colon)</div>
-<div class="ex-row"><span class="w">✗</span> The results; were excellent. (can't separate subject from verb)</div>
-</div></div>
-<div class="rc rc-punct"><h3>📌 Colon</h3><div class="ex"><div class="ex-hd">6 Examples ✓</div>
-<div class="ex-row"><span class="r">✓</span> Please bring the following<strong>:</strong> a pen, a ruler, a calculator.</div>
-<div class="ex-row"><span class="r">✓</span> Three teachers attended<strong>:</strong> Ms Lee, Mr Wong, and Dr Patel.</div>
-<div class="ex-row"><span class="r">✓</span> The result was clear<strong>:</strong> more support was needed.</div>
-<div class="ex-row"><span class="r">✓</span> She had one goal<strong>:</strong> to improve student outcomes.</div>
-<div class="ex-row"><span class="w">✗</span> Please bring<strong>:</strong> a pen, a ruler. (clause before : is not complete)</div>
-<div class="ex-row"><span class="w">✗</span> Three teachers attended<strong>;</strong> Ms Lee, Mr Wong. (semicolon ≠ colon)</div>
-</div></div>
-</div>
-<div class="sec-sub">4. Direct Speech, Dashes, and Titles</div>
-<div class="g2">
-<div class="rc rc-punct"><h3>📌 Direct Speech — 6 Rules</h3><ul>
-<li>Comma after reporting verb</li><li>Open with quotation marks</li><li>Capital letter to begin speech</li><li>Closing punctuation INSIDE quotes</li><li>New paragraph for each new speaker</li></ul><div class="ex"><div class="ex-hd">Examples</div>
-<div class="ex-row"><span class="r">✓</span> She said<strong>,</strong> <strong>"</strong>Please open your books.<strong>"</strong></div>
-<div class="ex-row"><span class="r">✓</span> "The meeting begins at nine<strong>,"</strong> he announced.</div>
-<div class="ex-row"><span class="r">✓</span> <strong>"</strong>Are you ready?<strong>"</strong> she asked.</div>
-<div class="ex-row"><span class="w">✗</span> She said, <strong>"please</strong> open your books." (no capital)</div>
-<div class="ex-row"><span class="w">✗</span> She said "Please open your books<strong>".</strong> (stop outside)</div>
-</div></div>
-<div class="rc rc-punct"><h3>📌 Em Dash and Australian Titles</h3>
-<p><strong>Em dash:</strong> Comes in pairs for parenthetical phrases.</p><div class="ex"><div class="ex-hd">Em Dash Examples</div>
-<div class="ex-row"><span class="r">✓</span> The report <strong>— due Friday —</strong> was incomplete.</div>
-<div class="ex-row"><span class="r">✓</span> We had one option <strong>—</strong> start again. (afterthought)</div>
-<div class="ex-row"><span class="w">✗</span> The report — due Friday was incomplete. (missing second dash)</div>
-</div>
-<p style="margin-top:.5rem"><strong>Australian titles:</strong> Mr, Dr, Mrs, Ms — NO full stop (contractions, not abbreviations).</p><div class="ex">
-<div class="ex-row"><span class="r">✓</span> Dear <strong>Mr Smith,</strong></div>
-<div class="ex-row"><span class="w">✗</span> Dear <strong>Mr.</strong> Smith, (American — not Australian)</div>
-<div class="ex-row"><span class="r">✓</span> <strong>Prof.</strong> Williams (abbreviated, so takes a stop)</div>
-</div></div>
-</div>
-<div class="sec-sub">5. Connective Adverb Patterns</div>
-<div class="tbl"><table><thead><tr><th>Connective</th><th>Type</th><th>Pattern</th><th>Example</th></tr></thead><tbody>
-<tr><td><strong>however</strong></td><td>contrast</td><td>clause; however, clause</td><td>The task was hard; however, she succeeded.</td></tr>
-<tr><td><strong>therefore</strong></td><td>result</td><td>clause; therefore, clause</td><td>He worked hard; therefore, he passed.</td></tr>
-<tr><td><strong>moreover</strong></td><td>addition</td><td>clause; moreover, clause</td><td>Results improved; moreover, attendance rose.</td></tr>
-<tr><td><strong>nevertheless</strong></td><td>concession</td><td>clause; nevertheless, clause</td><td>It was difficult; nevertheless, they succeeded.</td></tr>
-<tr><td><strong>consequently</strong></td><td>result</td><td>clause; consequently, clause</td><td>Support was given; consequently, results improved.</td></tr>
+<div class="sec-title"><span class="tag t-punct">🔤 Punctuation</span> Punctuation Rules — Each with 10 Clear Examples</div>
+<div class="call call-amber">📌 <strong>LANTITE Punctuation:</strong> ~16 questions. Types: select the correctly punctuated sentence, identify the incorrectly placed comma, correct an error in a sentence.</div>
+
+<!-- RULE 1: APOSTROPHES -->
+<div class="rule-card rc-punct">
+<div class="rule-header"><div class="rule-num">Rule 1</div><div class="rule-title">Apostrophes — Contractions (it's, they're, who's, you're)</div></div>
+<div class="rule-body">
+<div class="rule-explain">
+<strong>The Rule:</strong> An apostrophe in a contraction marks EXACTLY where letters were removed.<br><br>
+<strong>The expand test:</strong> Replace the word with its full form. If it makes sense → use the contraction. If not → use the non-apostrophe form.
+<div class="rule-table-wrap"><table class="rule-tbl"><thead><tr><th>Contraction</th><th>Full form</th><th>Non-apostrophe form</th></tr></thead><tbody>
+<tr><td><strong>it's</strong></td><td>it is / it has</td><td><strong>its</strong> = belonging to it</td></tr>
+<tr><td><strong>they're</strong></td><td>they are</td><td><strong>their</strong> = belonging to them / <strong>there</strong> = place</td></tr>
+<tr><td><strong>you're</strong></td><td>you are</td><td><strong>your</strong> = belonging to you</td></tr>
+<tr><td><strong>who's</strong></td><td>who is / who has</td><td><strong>whose</strong> = belonging to whom</td></tr>
+<tr><td><strong>should've</strong></td><td>should have</td><td>NEVER "should of" — always wrong</td></tr>
 </tbody></table></div>
 </div>
+<div class="rule-eg-title">📌 10 Examples</div>
 
-<!-- GRAMMAR PAGE -->
+<div class="rule-eg wrong">❌ "<u>Its</u> important that all students submit their work by Friday." — Test: "It is important" ✅ fits → needs apostrophe</div>
+<div class="rule-eg right">✅ "<u>It's</u> important that all students submit their work by Friday." — CORRECT: it's = it is</div>
+
+<div class="rule-eg wrong">❌ "The school updated <u>it's</u> attendance policy last term." — Test: "updated it is policy" ✗ doesn't fit → possession → no apostrophe</div>
+<div class="rule-eg right">✅ "The school updated <u>its</u> attendance policy last term." — CORRECT: its = belonging to it</div>
+
+<div class="rule-eg wrong">❌ "<u>Their</u> going on the excursion next Tuesday." — Test: "Their are going" ✗ → they + are → they're</div>
+<div class="rule-eg right">✅ "<u>They're</u> going on the excursion next Tuesday." — CORRECT: they're = they are</div>
+
+<div class="rule-eg wrong">❌ "Please put your bags over <u>they're</u>." — "over they are" ✗ → place → there</div>
+<div class="rule-eg right">✅ "Please put your bags over <u>there</u>." — CORRECT: there = a place</div>
+
+<div class="rule-eg wrong">❌ "Students handed in <u>there</u> assignments on time." — "there assignments" ✗ → belonging to them → their</div>
+<div class="rule-eg right">✅ "Students handed in <u>their</u> assignments on time." — CORRECT: their = belonging to them</div>
+
+<div class="rule-eg wrong">❌ "Could the person <u>who's</u> car is blocking the entrance please move it?" — Test: "who is car" ✗ → possession → whose</div>
+<div class="rule-eg right">✅ "Could the person <u>whose</u> car is blocking the entrance please move it?" — CORRECT: whose = belonging to whom</div>
+
+<div class="rule-eg wrong">❌ "<u>You're</u> assignment is due tomorrow." — Test: "You are assignment" ✗ → possession → your</div>
+<div class="rule-eg right">✅ "<u>Your</u> assignment is due tomorrow." — CORRECT: your = belonging to you</div>
+
+<div class="rule-eg wrong">❌ "She should <u>of</u> been informed about the schedule change." — ALWAYS WRONG: "of" is a preposition. You heard "should've" = should have</div>
+<div class="rule-eg right">✅ "She should <u>have</u> been informed about the schedule change." — CORRECT: always HAVE after modal verbs, never "of"</div>
+
+<div class="rule-eg wrong">❌ "The dog wagged <u>it's</u> tail enthusiastically." — Test: "wagged it is tail" ✗ → possession → its</div>
+<div class="rule-eg right">✅ "The dog wagged <u>its</u> tail enthusiastically." — CORRECT: its = belonging to it (no apostrophe)</div>
+
+<div class="rule-eg wrong">❌ "Teachers need to know <u>their</u> doing their best for students." ← Two errors: "their doing" → they're; "their best" = correct. Just fix first</div>
+<div class="rule-eg right">✅ "Teachers need to know <u>they're</u> doing their best for students." — CORRECT: they're = they are doing</div>
+
+<div class="rule-tip">💡 NEVER use apostrophes to make plurals: "two teacher's attended" ❌ → "two teachers attended" ✅. Apostrophes only mark contractions and possession.</div>
+</div></div>
+
+<!-- RULE 2: POSSESSION -->
+<div class="rule-card rc-punct">
+<div class="rule-header"><div class="rule-num">Rule 2</div><div class="rule-title">Apostrophes — Possession (Singular, Plural, Irregular)</div></div>
+<div class="rule-body">
+<div class="rule-explain">
+<strong>Singular noun</strong> → add <strong>'s</strong> (the teacher's desk)<br>
+<strong>Plural noun ending in s</strong> → add <strong>'</strong> only after the s (the teachers' staffroom)<br>
+<strong>Irregular plural (not ending in s)</strong> → add <strong>'s</strong> (the children's playground)<br>
+<strong>Possessive pronouns</strong> → NEVER take apostrophes: its, whose, their, ours, hers, his, yours, theirs
+</div>
+<div class="rule-eg-title">📌 10 Examples</div>
+
+<div class="rule-eg wrong">❌ "The <u>schools</u> policy needs to be updated." — WRONG: no apostrophe → sounds like multiple schools. Need singular possession → school's</div>
+<div class="rule-eg right">✅ "The <u>school's</u> policy needs to be updated." — CORRECT: singular school owns the policy → add 's</div>
+
+<div class="rule-eg wrong">❌ "The <u>student's</u> essays were all outstanding." (many students) — WRONG: student's = one student. Multiple = students'</div>
+<div class="rule-eg right">✅ "The <u>students'</u> essays were all outstanding." — CORRECT: plural ending s → apostrophe AFTER the s</div>
+
+<div class="rule-eg wrong">❌ "The <u>childrens</u> playground was newly renovated." — WRONG: children is irregular plural → needs 's</div>
+<div class="rule-eg right">✅ "The <u>children's</u> playground was newly renovated." — CORRECT: irregular plural (no s) → add 's</div>
+
+<div class="rule-eg wrong">❌ "All <u>teacher's</u> attended the professional development day." — WRONG: apostrophe making plural — NEVER. Just: teachers</div>
+<div class="rule-eg right">✅ "All <u>teachers</u> attended the professional development day." — CORRECT: plural only — no apostrophe</div>
+
+<div class="rule-eg wrong">❌ "The school looked after <u>it's</u> students very well." — WRONG: "it is students" ✗ → possession → its (no apostrophe)</div>
+<div class="rule-eg right">✅ "The school looked after <u>its</u> students very well." — CORRECT: possessive pronoun → no apostrophe</div>
+
+<div class="rule-eg wrong">❌ "The <u>women's</u> restroom is located near the library." ← Actually CORRECT! women is irregular plural → women's ✅</div>
+<div class="rule-eg right">✅ "The <u>women's</u> restroom is located near the library." — CORRECT: women = irregular plural (no s) → add 's</div>
+
+<div class="rule-eg wrong">❌ "The results of last <u>years'</u> test were remarkable." — WRONG: "last year's" = singular year owns the test → year's (not years')</div>
+<div class="rule-eg right">✅ "The results of last <u>year's</u> test were remarkable." — CORRECT: singular year → add 's</div>
+
+<div class="rule-eg wrong">❌ "The <u>1990's</u> were an important decade in education." — WRONG: apostrophe making a plural — NEVER</div>
+<div class="rule-eg right">✅ "The <u>1990s</u> were an important decade in education." — CORRECT: plural decade names never take apostrophes</div>
+
+<div class="rule-eg wrong">❌ "That is <u>our's</u> to decide." — WRONG: ours is a possessive pronoun — NEVER takes apostrophe</div>
+<div class="rule-eg right">✅ "That is <u>ours</u> to decide." — CORRECT: possessive pronouns (ours, theirs, his, hers, its, whose) never take apostrophes</div>
+
+<div class="rule-eg wrong">❌ "The <u>teachers</u>' resources were stored in the shared drive." — WRONG: needs to check: are we showing possession? Yes → teachers' (plural possessive)</div>
+<div class="rule-eg right">✅ "The <u>teachers'</u> resources were stored in the shared drive." — CORRECT: multiple teachers → teachers' (s then apostrophe)</div>
+</div></div>
+
+<!-- RULE 3: COMMAS -->
+<div class="rule-card rc-punct">
+<div class="rule-header"><div class="rule-num">Rule 3</div><div class="rule-title">Commas — 5 Uses + The Comma Splice Error</div></div>
+<div class="rule-body">
+<div class="rule-explain">
+<strong>USE 1 — After introductory phrase/clause:</strong> [intro]<strong>,</strong> [main clause]<br>
+<strong>USE 2 — Around non-restrictive clauses:</strong> [noun]<strong>,</strong> [extra info]<strong>,</strong> [verb]<br>
+<strong>USE 3 — Before FANBOYS joining 2 independent clauses:</strong> [clause]<strong>,</strong> but/and/so/yet/or [clause]<br>
+<strong>USE 4 — In lists:</strong> A<strong>,</strong> B<strong>,</strong> and C<br>
+<strong>USE 5 — After connective adverbs:</strong> ; however<strong>,</strong> / ; therefore<strong>,</strong><br><br>
+<strong>NEVER:</strong> Between subject and verb. Between verb and its object. To create a comma splice (joining 2 sentences with comma only).
+</div>
+<div class="rule-eg-title">📌 10 Examples</div>
+
+<div class="rule-eg wrong">❌ "Before the exam students should revise all topics." — WRONG: missing comma after introductory phrase "Before the exam"</div>
+<div class="rule-eg right">✅ "Before the exam<strong>,</strong> students should revise all topics." — CORRECT: comma after introductory phrase (USE 1)</div>
+
+<div class="rule-eg wrong">❌ "Although it was raining the excursion proceeded." — WRONG: subordinate clause before main clause → needs comma</div>
+<div class="rule-eg right">✅ "Although it was raining<strong>,</strong> the excursion proceeded." — CORRECT: subordinate clause + comma + main clause</div>
+
+<div class="rule-eg wrong">❌ "The report which was submitted late received a penalty." — WRONG: "which was submitted late" is extra info → needs commas on BOTH sides</div>
+<div class="rule-eg right">✅ "The report<strong>,</strong> which was submitted late<strong>,</strong> received a penalty." — CORRECT: non-restrictive clause (USE 2) — commas BOTH sides</div>
+
+<div class="rule-eg wrong">❌ "Mr Smith, who arrived first was chosen as leader." — WRONG: comma before but not after "who arrived first" — need BOTH</div>
+<div class="rule-eg right">✅ "Mr Smith<strong>,</strong> who arrived first<strong>,</strong> was chosen as leader." — CORRECT: commas BOTH sides of non-restrictive clause</div>
+
+<div class="rule-eg wrong">❌ "She was tired but she continued marking." — WRONG: coordinating conjunction "but" joining two independent clauses → needs comma before "but"</div>
+<div class="rule-eg right">✅ "She was tired<strong>,</strong> but she continued marking." — CORRECT: comma before FANBOYS word (USE 3)</div>
+
+<div class="rule-eg wrong">❌ "Students studied hard, they all passed." — WRONG: comma splice — two complete sentences joined by comma only → NOT allowed</div>
+<div class="rule-eg right">✅ "Students studied hard<strong>; they</strong> all passed." — CORRECT: semicolon between two independent clauses (or use: ..hard, and they all passed.)</div>
+
+<div class="rule-eg wrong">❌ "The original goal of reaching the summit in time for lunch<strong>,</strong> was overly ambitious." — WRONG: comma separates subject from verb — NEVER allowed</div>
+<div class="rule-eg right">✅ "The original goal of reaching the summit in time for lunch was overly ambitious." — CORRECT: no comma between subject and its verb</div>
+
+<div class="rule-eg wrong">❌ "The students worked hard; however they still struggled." — WRONG: "however" must be followed by a comma → ; however,</div>
+<div class="rule-eg right">✅ "The students worked hard<strong>; however,</strong> they still struggled." — CORRECT: semicolon before, comma after connective adverb</div>
+
+<div class="rule-eg wrong">❌ "Please bring: a pen a ruler and a calculator." — WRONG: list items need commas between them</div>
+<div class="rule-eg right">✅ "Please bring: a pen<strong>,</strong> a ruler<strong>,</strong> and a calculator." — CORRECT: commas separate list items (USE 4)</div>
+
+<div class="rule-eg wrong">❌ "Students who do not submit, will receive a zero." — WRONG: comma between subject clause and verb. "Students who do not submit" is restrictive (essential) → no commas</div>
+<div class="rule-eg right">✅ "Students who do not submit will receive a zero." — CORRECT: restrictive clause — no commas. Removing "who do not submit" would change the meaning → essential → no commas</div>
+</div></div>
+
+<!-- RULE 4: SEMICOLONS AND COLONS -->
+<div class="rule-card rc-punct">
+<div class="rule-header"><div class="rule-num">Rule 4</div><div class="rule-title">Semicolons and Colons — When and How</div></div>
+<div class="rule-body">
+<div class="rule-explain">
+<strong>Semicolon (;):</strong> Joins two independent clauses. Both parts must be complete sentences. Also used before connective adverbs (however, therefore, moreover, consequently).<br><br>
+<strong>Colon (:):</strong> Introduces what follows — a list, an explanation, or an elaboration. The clause BEFORE the colon must be a complete independent sentence by itself.
+</div>
+<div class="rule-eg-title">📌 10 Examples</div>
+
+<div class="rule-eg wrong">❌ "The task was challenging, the students excelled." — WRONG: comma splice — two independent clauses → use semicolon</div>
+<div class="rule-eg right">✅ "The task was challenging<strong>;</strong> the students excelled." — CORRECT: semicolon joins two equally weighted independent clauses</div>
+
+<div class="rule-eg wrong">❌ "Results improved; moreover they all exceeded the benchmark." — WRONG: "moreover" must be followed by a comma</div>
+<div class="rule-eg right">✅ "Results improved<strong>; moreover,</strong> they all exceeded the benchmark." — CORRECT: ; + connective adverb + ,</div>
+
+<div class="rule-eg wrong">❌ "Please bring: a pen, a ruler, and a calculator." — WRONG: "Please bring" alone is NOT a complete sentence → colon not valid here</div>
+<div class="rule-eg right">✅ "Please bring the following<strong>:</strong> a pen, a ruler, and a calculator." — CORRECT: "Please bring the following" IS complete → colon valid</div>
+
+<div class="rule-eg wrong">❌ "Three teachers attended; Ms Lee, Mr Wong, and Dr Patel." — WRONG: semicolon before a list is wrong → use colon</div>
+<div class="rule-eg right">✅ "Three teachers attended<strong>:</strong> Ms Lee, Mr Wong, and Dr Patel." — CORRECT: colon introduces the list</div>
+
+<div class="rule-eg wrong">❌ "She had one goal, to improve student outcomes." — WRONG: comma before a single elaboration → should be colon</div>
+<div class="rule-eg right">✅ "She had one goal<strong>:</strong> to improve student outcomes." — CORRECT: colon introduces elaboration of "one goal"</div>
+
+<div class="rule-eg wrong">❌ "He failed; therefore he must reapply." — WRONG: "therefore" must be followed by a comma</div>
+<div class="rule-eg right">✅ "He failed<strong>; therefore,</strong> he must reapply." — CORRECT: ; therefore,</div>
+
+<div class="rule-eg wrong">❌ "The result: was that more support was needed." — WRONG: colon between subject and verb — NEVER allowed</div>
+<div class="rule-eg right">✅ "The result was clear<strong>:</strong> more support was needed." — CORRECT: complete clause before colon, explanation after</div>
+
+<div class="rule-eg wrong">❌ "She worked hard; but she still struggled." — WRONG: semicolon before FANBOYS (but) is wrong — use comma before coordinating conjunctions</div>
+<div class="rule-eg right">✅ "She worked hard<strong>,</strong> but she still struggled." — CORRECT: comma before coordinating conjunction "but"</div>
+
+<div class="rule-eg wrong">❌ "The school offers: music, art, drama, and sport." — WRONG: incomplete clause before colon. "The school offers" needs an object word to complete it first</div>
+<div class="rule-eg right">✅ "The school offers a wide range of activities<strong>:</strong> music, art, drama, and sport." — CORRECT: complete clause before colon</div>
+
+<div class="rule-eg wrong">❌ "He tried; consequently he failed." — WRONG: "consequently" must be followed by a comma</div>
+<div class="rule-eg right">✅ "He tried hard<strong>; consequently,</strong> he was surprised by the outcome." — CORRECT: ; + connective adverb + ,</div>
+</div></div>
+
+<!-- RULE 5: DIRECT SPEECH -->
+<div class="rule-card rc-punct">
+<div class="rule-header"><div class="rule-num">Rule 5</div><div class="rule-title">Direct Speech and Quotation Marks</div></div>
+<div class="rule-body">
+<div class="rule-explain">
+<strong>Rules for direct speech:</strong><br>
+1. Comma AFTER the reporting verb (said, asked, shouted, replied)<br>
+2. Opening quotation mark BEFORE the speech<br>
+3. CAPITAL letter to begin the speech<br>
+4. Closing punctuation goes INSIDE the final quotation mark<br>
+5. In Australian English: Mr, Dr, Mrs, Ms have NO full stop (contractions, not abbreviations)
+</div>
+<div class="rule-eg-title">📌 10 Examples</div>
+
+<div class="rule-eg wrong">❌ 'The teacher said "please open your books."' — TWO errors: missing comma after "said"; "please" should be capitalised</div>
+<div class="rule-eg right">✅ 'The teacher said<strong>, "</strong>Please open your books<strong>."</strong>' — CORRECT: comma after said, capital P, period inside quote</div>
+
+<div class="rule-eg wrong">❌ 'She said, "Please open your books".' — WRONG: full stop is OUTSIDE the quote mark — in Australian English it goes inside</div>
+<div class="rule-eg right">✅ 'She said, "Please open your books<strong>."</strong>' — CORRECT: full stop inside closing quotation mark</div>
+
+<div class="rule-eg wrong">❌ '"are you ready?" she asked.' — WRONG: "are" should be capitalised as it begins the speech</div>
+<div class="rule-eg right">✅ '"<strong>A</strong>re you ready?" she asked.' — CORRECT: capital A begins the speech</div>
+
+<div class="rule-eg wrong">❌ 'He said: "The meeting begins at nine."' — WRONG: colon is uncommon after reporting verb — use a comma</div>
+<div class="rule-eg right">✅ 'He said<strong>,</strong> "The meeting begins at nine."' — CORRECT: comma after reporting verb</div>
+
+<div class="rule-eg wrong">❌ '"Come in" he said "and sit down."' — WRONG: missing comma after "in" and before "he"</div>
+<div class="rule-eg right">✅ '"Come in<strong>,"</strong> he said<strong>, "</strong>and sit down."' — CORRECT: speech → comma inside → reporting verb → comma → continuation</div>
+
+<div class="rule-eg wrong">❌ "Dear <u>Mr.</u> Smith, I am writing to apply for the position." — WRONG: Mr. with full stop is American. Australian = Mr (no stop)</div>
+<div class="rule-eg right">✅ "Dear <u>Mr</u> Smith, I am writing to apply for the position." — CORRECT: Mr, Dr, Mrs, Ms have NO full stop in Australian English</div>
+
+<div class="rule-eg wrong">❌ '"Samantha shouted Mr Black come here quickly."' — WRONG: quote marks wrap everything including the reporting clause — completely wrong structure</div>
+<div class="rule-eg right">✅ '"Samantha<strong>,"</strong> shouted Mr Black<strong>. "</strong>Come here quickly<strong>."</strong>' — CORRECT: name with comma inside first quote; then separate command in second quote</div>
+
+<div class="rule-eg wrong">❌ 'The principal said "The assembly will begin at 9 am.' — WRONG: missing closing quotation mark</div>
+<div class="rule-eg right">✅ 'The principal said, "The assembly will begin at 9 am<strong>."</strong>' — CORRECT: opening and closing quotes both present; period inside</div>
+
+<div class="rule-eg wrong">❌ '"The results," she said "were better than expected."' — WRONG: missing comma after second "said" before reopening speech</div>
+<div class="rule-eg right">✅ '"The results," she said<strong>, "</strong>were better than expected."' — CORRECT: comma after reporting clause before resuming speech</div>
+
+<div class="rule-eg wrong">❌ 'She asked "is everyone ready for the exam?"' — TWO errors: missing comma after "asked"; "is" should be capitalised</div>
+<div class="rule-eg right">✅ 'She asked<strong>, "</strong>Is everyone ready for the exam<strong>?"</strong>' — CORRECT: comma after asked, capital I, question mark inside quote</div>
+</div></div>
+
+<!-- RULE 6: i.e. vs e.g. -->
+<div class="rule-card rc-punct">
+<div class="rule-header"><div class="rule-num">Rule 6</div><div class="rule-title">i.e. vs e.g. — Tested Directly in 2023 LANTITE Paper</div></div>
+<div class="rule-body">
+<div class="rule-explain">
+<strong>i.e.</strong> (Latin: <em>id est</em> = "that is") — gives the ONE specific meaning or definition. Nothing else is possible.<br>
+<strong>e.g.</strong> (Latin: <em>exempli gratia</em> = "for example") — gives one or more examples from many possibilities.<br><br>
+<strong>Quick test:</strong> Replace with "that is" — if it fits exactly → i.e. Replace with "for example" — if other examples also exist → e.g.
+</div>
+<div class="rule-eg-title">📌 10 Examples</div>
+
+<div class="rule-eg wrong">❌ "School expos are a chance to showcase achievements, <u>i.e.</u> photos of the high ropes course." — WRONG: photos are ONE example from many → e.g.</div>
+<div class="rule-eg right">✅ "School expos are a chance to showcase achievements, <u>e.g.</u> photos of the high ropes course." — CORRECT: one example from many → e.g.</div>
+
+<div class="rule-eg wrong">❌ "School expos showcase achievements, <u>e.g.</u> those in which students challenged themselves to present their best efforts." — WRONG: this defines exactly what "greatest achievements" means → i.e.</div>
+<div class="rule-eg right">✅ "School expos showcase achievements, <u>i.e.</u> those in which students challenged themselves to present their best efforts." — CORRECT: one specific meaning/definition → i.e.</div>
+
+<div class="rule-eg wrong">❌ "Child-centred visitors, <u>i.e.</u> swim teachers, sports coaches, allied health professionals, must hold a WWCC." — WRONG: these are examples of child-centred visitors, not the only definition → e.g.</div>
+<div class="rule-eg right">✅ "Child-centred visitors, <u>e.g.</u> swim teachers, sports coaches, allied health professionals, must hold a WWCC." — CORRECT: examples from a broader category → e.g.</div>
+
+<div class="rule-eg wrong">❌ "She had only one goal, <u>e.g.</u> to pass the LANTITE." — WRONG: she has ONE specific goal, not multiple possible examples → i.e.</div>
+<div class="rule-eg right">✅ "She had only one goal, <u>i.e.</u> to pass the LANTITE." — CORRECT: one specific thing = i.e.</div>
+
+<div class="rule-eg right">✅ "Teachers need to attend professional development, <u>e.g.</u> workshops, conferences, or online courses." — CORRECT: workshops/conferences are examples — other PD types also exist → e.g.</div>
+<div class="rule-eg right">✅ "The exemption applies only to qualified professionals, <u>i.e.</u> those who have already undergone higher-level screening." — CORRECT: this defines exactly which professionals → i.e.</div>
+<div class="rule-eg right">✅ "Connective adverbs, <u>e.g.</u> however, therefore, moreover, must be preceded by a semicolon." — CORRECT: examples from the category → e.g.</div>
+<div class="rule-eg right">✅ "The report had one major finding, <u>i.e.</u> that rural youth are leaving their communities." — CORRECT: one specific finding → i.e.</div>
+<div class="rule-eg right">✅ "Several items are required, <u>e.g.</u> a pen, a ruler, and a calculator." — CORRECT: examples of items (others could also be required) → e.g.</div>
+<div class="rule-eg right">✅ "The assessment uses one specific scale, <u>i.e.</u> the National Standard Score, to report results." — CORRECT: one specific scale named → i.e.</div>
+</div></div>
+
+<!-- PUNCTUATION PRACTICE -->
+<div class="sec-sub" style="margin-top:1.5rem">✏️ Punctuation Practice — 10 LANTITE-Style Questions</div>
+<div class="call call-amber">Read each question carefully and click your answer. You will see an explanation for EVERY option.</div>
+<div id="punct-pqs"></div>
+</div>
+
+
 <div id="page-grammar" class="page">
-<div class="sec-title"><span class="tag t-gram">Grammar</span> Complete Grammar Rules — All Topics with Examples</div>
-<div class="sec-sub">1. Subject-Verb Agreement</div>
-<div class="g2">
-<div class="rc rc-gram"><h3>📌 The subject controls the verb — not words in between</h3><div class="ex"><div class="ex-hd">8 Examples</div>
-<div class="ex-row"><span class="r">✓</span> The <strong>range</strong> of courses offered <strong>is</strong> impressive. (range = sing.)</div>
-<div class="ex-row"><span class="r">✓</span> A <strong>number</strong> of students <strong>are</strong> absent. ("a number of" = plural)</div>
-<div class="ex-row"><span class="r">✓</span> The <strong>number</strong> of students <strong>is</strong> rising. ("the number" = singular)</div>
-<div class="ex-row"><span class="r">✓</span> <strong>Each</strong> of the teachers <strong>has</strong> submitted. (each = always singular)</div>
-<div class="ex-row"><span class="r">✓</span> The <strong>data suggests</strong> intervention is needed. (singular in Aus.)</div>
-<div class="ex-row"><span class="r">✓</span> The <strong>committee has</strong> made its decision. (collective = singular)</div>
-<div class="ex-row"><span class="w">✗</span> The range of courses offered <em>are</em> impressive.</div>
-<div class="ex-row"><span class="w">✗</span> Each of the teachers <em>have</em> submitted.</div>
-</div></div>
-<div class="rc rc-gram"><h3>📌 Neither…nor / Either…or — Closer noun wins</h3><div class="ex"><div class="ex-hd">6 Examples</div>
-<div class="ex-row"><span class="r">✓</span> Neither the <em>teachers</em> nor the <strong>principal</strong> <strong>was</strong> informed. (sing.)</div>
-<div class="ex-row"><span class="r">✓</span> Either the <em>principal</em> or the <strong>teachers</strong> <strong>were</strong> responsible. (pl.)</div>
-<div class="ex-row"><span class="r">✓</span> Neither <em>she</em> nor <strong>they</strong> <strong>were</strong> present. (they = pl.)</div>
-<div class="ex-row"><span class="r">✓</span> Either <em>boys</em> or <strong>the girl</strong> <strong>is</strong> correct. (girl = sing.)</div>
-<div class="ex-row"><span class="w">✗</span> Neither the teachers nor the principal <em>were</em> informed.</div>
-</div><div class="mem"><strong>🧠 Trick</strong>Cover everything before "nor/or" — just look at what's nearest the verb. That noun decides.</div></div>
+<div class="sec-title"><span class="tag t-gram">📐 Grammar</span> Grammar Rules — Each with 10 Clear Examples</div>
+<div class="call call-blue">📌 <strong>LANTITE Grammar:</strong> ~35 questions. Types: select the grammatically correct sentence, identify and correct an error, choose the correct word form, fill the blank.</div>
+
+<!-- RULE 1 -->
+<div class="rule-card rc-gram">
+<div class="rule-header"><div class="rule-num">Rule 1</div><div class="rule-title">Subject-Verb Agreement — Ignore Phrases Between Subject and Verb</div></div>
+<div class="rule-body">
+<div class="rule-explain">
+<strong>The Rule:</strong> The verb agrees with the GRAMMATICAL SUBJECT — not with nouns in prepositional phrases between the subject and verb. Cover "of the..." and read just: [subject] [verb].<br><br>
+<strong>Key patterns to memorise:</strong>
+<ul style="margin:.4rem 0 0 1.2rem;line-height:2">
+<li>"The number of students" = <strong>singular</strong> → The number IS rising</li>
+<li>"A number of students" = <strong>plural</strong> → A number ARE absent</li>
+<li>"Each / every / either / neither" = always <strong>singular</strong></li>
+<li>Collective nouns (team, committee, government) = <strong>singular</strong> in Australian English</li>
+<li>"One of the students who" → the verb after "who" agrees with "students" (plural)</li>
+</ul>
 </div>
-<div class="sec-sub">2. Should Have / Could Have — NEVER "of"</div>
-<div class="rc rc-gram" style="margin-bottom:1.5rem"><h3>📌 The most penalised grammar error in LANTITE</h3><div class="g2">
-<div class="ex"><div class="ex-hd">Always WRONG ✗</div>
-<div class="ex-row"><span class="w">✗</span> She should <strong>of</strong> been informed.</div>
-<div class="ex-row"><span class="w">✗</span> He could <strong>of</strong> asked for help.</div>
-<div class="ex-row"><span class="w">✗</span> They would <strong>of</strong> attended.</div>
-<div class="ex-row"><span class="w">✗</span> She might <strong>of</strong> succeeded.</div>
-<div class="ex-row"><span class="w">✗</span> It must <strong>of</strong> been lost.</div>
+<div class="rule-eg-title">📌 10 Examples</div>
+
+<div class="rule-eg wrong">❌ "The range of activities offered <u>are</u> impressive." — WRONG: cover "of activities offered" → "The range ___ impressive" → singular → is</div>
+<div class="rule-eg right">✅ "The range of activities offered <u>is</u> impressive." — CORRECT: "The range" is singular → is</div>
+
+<div class="rule-eg wrong">❌ "The pace of technological innovations and improvements <u>are</u> constantly increasing." — WRONG: subject = "The pace" (singular) → is</div>
+<div class="rule-eg right">✅ "The pace of technological innovations and improvements <u>is</u> constantly increasing." — CORRECT: ignore "of innovations..." → "The pace is"</div>
+
+<div class="rule-eg wrong">❌ "Each of the students <u>have</u> submitted their work." — WRONG: "each" is ALWAYS singular → has</div>
+<div class="rule-eg right">✅ "Each of the students <u>has</u> submitted their work." — CORRECT: each = always singular → has</div>
+
+<div class="rule-eg wrong">❌ "The committee <u>have</u> made their decision." — WRONG: Australian English treats collective nouns as singular → has</div>
+<div class="rule-eg right">✅ "The committee <u>has</u> made its decision." — CORRECT: collective noun = singular in Australian English → has</div>
+
+<div class="rule-eg wrong">❌ "The number of students <u>are</u> increasing each year." — WRONG: "the number" = singular → is</div>
+<div class="rule-eg right">✅ "The number of students <u>is</u> increasing each year." — CORRECT: "the number" → singular → is</div>
+
+<div class="rule-eg wrong">❌ "A number of teachers <u>has</u> raised concerns." — WRONG: "a number of" = plural → have</div>
+<div class="rule-eg right">✅ "A number of teachers <u>have</u> raised concerns." — CORRECT: "a number of" → plural → have</div>
+
+<div class="rule-eg wrong">❌ "Every student and teacher <u>were</u> invited to the event." — WRONG: "every...and..." = singular → was</div>
+<div class="rule-eg right">✅ "Every student and teacher <u>was</u> invited to the event." — CORRECT: "every" makes the entire phrase singular → was</div>
+
+<div class="rule-eg wrong">❌ "The data <u>suggest</u> that intervention is needed." — In Australian academic English, "data" is treated as singular → suggests</div>
+<div class="rule-eg right">✅ "The data <u>suggests</u> that intervention is needed." — CORRECT: Australian academic English treats "data" as singular</div>
+
+<div class="rule-eg wrong">❌ "Either option <u>are</u> acceptable in this context." — WRONG: "either" is always singular → is</div>
+<div class="rule-eg right">✅ "Either option <u>is</u> acceptable in this context." — CORRECT: either = singular → is</div>
+
+<div class="rule-eg wrong">❌ "The results of all three tests <u>was</u> submitted on Friday." — WRONG: cover "of all three tests" → "The results ___ submitted" → plural → were</div>
+<div class="rule-eg right">✅ "The results of all three tests <u>were</u> submitted on Friday." — CORRECT: "The results" → plural → were</div>
+</div></div>
+
+<!-- RULE 2 -->
+<div class="rule-card rc-gram">
+<div class="rule-header"><div class="rule-num">Rule 2</div><div class="rule-title">Neither...Nor / Either...Or — Proximity Rule</div></div>
+<div class="rule-body">
+<div class="rule-explain">
+<strong>The Rule:</strong> With "neither...nor" and "either...or", the verb agrees with the noun CLOSEST to it — the one immediately before the verb. Cover everything before "nor/or" — only the nearest noun decides.
 </div>
-<div class="ex"><div class="ex-hd">Always CORRECT ✓</div>
-<div class="ex-row"><span class="r">✓</span> She should <strong>have</strong> been informed.</div>
-<div class="ex-row"><span class="r">✓</span> He could <strong>have</strong> asked for help.</div>
-<div class="ex-row"><span class="r">✓</span> They would <strong>have</strong> attended.</div>
-<div class="ex-row"><span class="r">✓</span> She might <strong>have</strong> succeeded.</div>
-<div class="ex-row"><span class="r">✓</span> It must <strong>have</strong> been lost.</div>
-</div></div></div>
-<div class="sec-sub">3. Pronouns, Who/Whom, Dangling Participles</div>
-<div class="g2">
-<div class="rc rc-gram"><h3>📌 Object Pronouns After Prepositions</h3><div class="ex"><div class="ex-hd">8 Examples</div>
-<div class="ex-row"><span class="r">✓</span> Between you and <strong>me</strong>, the results were poor.</div>
-<div class="ex-row"><span class="r">✓</span> The prize was awarded to <strong>her</strong> and <strong>me</strong>.</div>
-<div class="ex-row"><span class="r">✓</span> This is a matter for <strong>us</strong> to decide.</div>
-<div class="ex-row"><span class="r">✓</span> The report was sent to <strong>him</strong> and <strong>her</strong>.</div>
-<div class="ex-row"><span class="w">✗</span> Between you and <strong>I</strong>, the results were poor.</div>
-<div class="ex-row"><span class="w">✗</span> The prize was awarded to <strong>she</strong> and <strong>I</strong>.</div>
-<div class="ex-row"><span class="w">✗</span> Between <strong>myself</strong> and you.</div>
-<div class="ex-row"><span class="w">✗</span> For <strong>I</strong> to decide.</div>
-</div><div class="mem"><strong>🧠 Trick</strong>Remove one: "between…I" → sounds wrong → use "me".</div></div>
-<div class="rc rc-gram"><h3>📌 Who vs Whom + Dangling Participles</h3>
-<div class="ex"><div class="ex-hd">Who / Whom</div>
-<div class="ex-row"><span class="r">✓</span> <strong>Who</strong> submitted the report? (he submitted = who)</div>
-<div class="ex-row"><span class="r">✓</span> <strong>Whom</strong> did you contact? (you contacted him = whom)</div>
-<div class="ex-row"><span class="r">✓</span> To <strong>whom</strong> was the letter addressed?</div>
-<div class="ex-row"><span class="w">✗</span> <strong>Whom</strong> submitted the report? (wrong)</div>
-</div><div class="mem"><strong>🧠 Trick</strong>Replace: "him" fits → whom; "he" fits → who.</div>
-<div class="ex" style="margin-top:.5rem"><div class="ex-hd">Dangling Participles</div>
-<div class="ex-row"><span class="w">✗</span> Arriving late, <em>the lesson had already begun.</em></div>
-<div class="ex-row"><span class="r">✓</span> Arriving late, <em>the teacher found the lesson had begun.</em></div>
-<div class="ex-row"><span class="w">✗</span> Being young, <em>it is difficult to understand rules.</em></div>
-<div class="ex-row"><span class="r">✓</span> Being young, <em>children find it difficult to understand rules.</em></div>
+<div class="rule-eg-title">📌 10 Examples</div>
+
+<div class="rule-eg wrong">❌ "Neither the teachers nor the principal <u>were</u> informed." — Cover "Neither the teachers nor" → "the principal ___ informed" → singular → was</div>
+<div class="rule-eg right">✅ "Neither the teachers nor the principal <u>was</u> informed." — CORRECT: closest = principal (singular) → was</div>
+
+<div class="rule-eg wrong">❌ "Either the principal or the teachers <u>was</u> responsible." — Closest = "the teachers" (plural) → were</div>
+<div class="rule-eg right">✅ "Either the principal or the teachers <u>were</u> responsible." — CORRECT: closest = teachers (plural) → were</div>
+
+<div class="rule-eg wrong">❌ "Neither the student nor the teachers <u>was</u> informed." — Closest = "the teachers" (plural) → were</div>
+<div class="rule-eg right">✅ "Neither the student nor the teachers <u>were</u> informed." — CORRECT: teachers is plural → were</div>
+
+<div class="rule-eg wrong">❌ "Either the teachers or the principal <u>are</u> making the final call." — Closest = "the principal" (singular) → is</div>
+<div class="rule-eg right">✅ "Either the teachers or the principal <u>is</u> making the final call." — CORRECT: closest = principal (singular) → is</div>
+
+<div class="rule-eg wrong">❌ "Neither she nor I <u>was</u> aware of the change." — Closest = "I" (singular — but use plural "were" when I is involved)</div>
+<div class="rule-eg right">✅ "Neither she nor I <u>were</u> aware of the change." — CORRECT: when "I" is the closest noun, use "were" for natural English</div>
+
+<div class="rule-eg right">✅ "Either the deputy or the principal <u>is</u> available for the meeting." — Closest = principal (singular) → is ✅</div>
+<div class="rule-eg right">✅ "Neither the worksheets nor the textbook <u>was</u> sufficient on its own." — Closest = textbook (singular) → was ✅</div>
+<div class="rule-eg right">✅ "Either the students or the teacher <u>is</u> mistaken about the due date." — Closest = teacher (singular) → is ✅</div>
+<div class="rule-eg right">✅ "Neither the report nor the recommendations <u>were</u> accepted." — Closest = recommendations (plural) → were ✅</div>
+<div class="rule-eg right">✅ "Either the test or the assignments <u>were</u> causing the most stress." — Closest = assignments (plural) → were ✅</div>
 </div></div>
+
+<!-- RULE 3 -->
+<div class="rule-card rc-gram">
+<div class="rule-header"><div class="rule-num">Rule 3</div><div class="rule-title">Should/Could/Would HAVE — Never "of"</div></div>
+<div class="rule-body">
+<div class="rule-explain">
+<strong>The Rule:</strong> After modal verbs (should, could, would, might, must, may), the next word is always HAVE — never "of". "Of" is a preposition and is grammatically impossible here. The confusion comes from mishearing "should've" (should have) as "should of".
 </div>
-<div class="sec-sub">4. Comparatives, Fewer/Less, Tense, Parallelism</div>
-<div class="g2">
-<div class="rc rc-gram"><h3>📌 Comparatives &amp; Superlatives</h3><div class="ex"><div class="ex-hd">8 Examples</div>
-<div class="ex-row"><span class="r">✓</span> Of <strong>two</strong> plans, the second is <strong>more</strong> cost-effective.</div>
-<div class="ex-row"><span class="r">✓</span> Of <strong>three</strong> plans, the second is the <strong>most</strong> cost-effective.</div>
-<div class="ex-row"><span class="r">✓</span> She is the <strong>tallest</strong> student in the class. (3+ students)</div>
-<div class="ex-row"><span class="r">✓</span> This essay is <strong>better</strong> than the last one. (2 things)</div>
-<div class="ex-row"><span class="w">✗</span> Of the two, the second is <strong>most</strong> cost-effective.</div>
-<div class="ex-row"><span class="w">✗</span> She is the <strong>most tallest</strong>. (double superlative)</div>
-<div class="ex-row"><span class="w">✗</span> This essay is <strong>more better</strong>. (double comparative)</div>
+<div class="rule-eg-title">📌 10 Examples</div>
+
+<div class="rule-eg wrong">❌ "She should <u>of</u> attended the meeting." — WRONG: "of" is always wrong after a modal verb. You heard "should've" = should have</div>
+<div class="rule-eg right">✅ "She should <u>have</u> attended the meeting." — CORRECT: modal + HAVE + past participle</div>
+
+<div class="rule-eg wrong">❌ "He could <u>of</u> asked for an extension." — WRONG</div>
+<div class="rule-eg right">✅ "He could <u>have</u> asked for an extension." — CORRECT: could have</div>
+
+<div class="rule-eg wrong">❌ "They would <u>of</u> come if they had known." — WRONG</div>
+<div class="rule-eg right">✅ "They would <u>have</u> come if they had known." — CORRECT: would have</div>
+
+<div class="rule-eg wrong">❌ "The results might <u>of</u> been different with more support." — WRONG</div>
+<div class="rule-eg right">✅ "The results might <u>have</u> been different with more support." — CORRECT: might have</div>
+
+<div class="rule-eg wrong">❌ "Your essay could <u>of</u> included more quotations." — WRONG</div>
+<div class="rule-eg right">✅ "Your essay could <u>have</u> included more quotations." — CORRECT: could have</div>
+
+<div class="rule-eg wrong">❌ "The teacher must <u>of</u> forgotten to set the homework." — WRONG</div>
+<div class="rule-eg right">✅ "The teacher must <u>have</u> forgotten to set the homework." — CORRECT: must have</div>
+
+<div class="rule-eg wrong">❌ "We may <u>of</u> made an error in the calculation." — WRONG</div>
+<div class="rule-eg right">✅ "We may <u>have</u> made an error in the calculation." — CORRECT: may have</div>
+
+<div class="rule-eg wrong">❌ "I should <u>of</u> read the instructions more carefully." — WRONG</div>
+<div class="rule-eg right">✅ "I should <u>have</u> read the instructions more carefully." — CORRECT: should have</div>
+
+<div class="rule-eg wrong">❌ "The school would <u>of</u> implemented this earlier." — WRONG</div>
+<div class="rule-eg right">✅ "The school would <u>have</u> implemented this earlier." — CORRECT: would have</div>
+
+<div class="rule-eg wrong">❌ "Students might <u>of</u> benefited from more explicit teaching." — WRONG</div>
+<div class="rule-eg right">✅ "Students might <u>have</u> benefited from more explicit teaching." — CORRECT: might have</div>
 </div></div>
-<div class="rc rc-gram"><h3>📌 Fewer vs Less / Parallelism</h3><div class="ex"><div class="ex-hd">Fewer / Less</div>
-<div class="ex-row"><span class="r">✓</span> <strong>Fewer</strong> students enrolled. (students = countable)</div>
-<div class="ex-row"><span class="r">✓</span> We have <strong>less</strong> time than expected. (time = uncountable)</div>
-<div class="ex-row"><span class="w">✗</span> <strong>Less</strong> students enrolled. (wrong)</div>
-</div><div class="ex" style="margin-top:.5rem"><div class="ex-hd">Parallelism</div>
-<div class="ex-row"><span class="r">✓</span> Students should <strong>read</strong> widely, <strong>write</strong> regularly, and <strong>speak</strong> confidently.</div>
-<div class="ex-row"><span class="r">✓</span> Not only <strong>poorly written</strong> but also <strong>badly punctuated</strong>.</div>
-<div class="ex-row"><span class="w">✗</span> Students should read widely, writing regularly, and to speak.</div>
-</div></div>
+
+<!-- RULE 4 -->
+<div class="rule-card rc-gram">
+<div class="rule-header"><div class="rule-num">Rule 4</div><div class="rule-title">Fewer vs Less / Comparatives and Superlatives</div></div>
+<div class="rule-body">
+<div class="rule-explain">
+<strong>Fewer</strong> = countable nouns (things you can number: students, days, responses, books)<br>
+<strong>Less</strong> = uncountable nouns (things you cannot count individually: time, water, funding, effort)<br><br>
+<strong>Comparative</strong> (-er / more) = comparing 2 things<br>
+<strong>Superlative</strong> (-est / most) = comparing 3 or more things<br>
+<strong>NEVER</strong> double: "more better" / "most tallest" / "more easier" are always wrong
 </div>
-<div class="sec-sub">5. Word Usage, Register, Fixed Expressions</div>
-<div class="g2">
-<div class="rc rc-gram"><h3>📌 Affect/Effect, Imply/Infer, Bored With</h3><div class="ex">
-<div class="ex-row"><span class="r">✓</span> Noise can <strong>affect</strong> concentration. (verb = influence)</div>
-<div class="ex-row"><span class="r">✓</span> The <strong>effect</strong> was immediate. (noun = result)</div>
-<div class="ex-row"><span class="r">✓</span> The report <strong>implies</strong> more funding is needed. (writer suggests)</div>
-<div class="ex-row"><span class="r">✓</span> We can <strong>infer</strong> that standards are rising. (reader concludes)</div>
-<div class="ex-row"><span class="r">✓</span> Students who are <strong>bored with</strong> the topic disengage. (not "of")</div>
-<div class="ex-row"><span class="r">✓</span> The new system is <strong>superior to</strong> the old one. (not "than")</div>
-<div class="ex-row"><span class="r">✓</span> The new system is <strong>different from</strong> the old one. (formal)</div>
+<div class="rule-eg-title">📌 10 Examples</div>
+
+<div class="rule-eg wrong">❌ "We have had <u>less</u> responses than we were expecting." — WRONG: responses are countable (1 response, 2 responses...) → fewer</div>
+<div class="rule-eg right">✅ "We have had <u>fewer</u> responses than we were expecting." — CORRECT: responses = countable → fewer</div>
+
+<div class="rule-eg wrong">❌ "Students have <u>fewer</u> time to complete the task." — WRONG: time is uncountable → less</div>
+<div class="rule-eg right">✅ "Students have <u>less</u> time to complete the task." — CORRECT: time = uncountable → less</div>
+
+<div class="rule-eg wrong">❌ "Of the two plans, this is the <u>most</u> effective." — WRONG: only 2 things → comparative → more effective</div>
+<div class="rule-eg right">✅ "Of the two plans, this is <u>more</u> effective." — CORRECT: 2 things → comparative (more)</div>
+
+<div class="rule-eg wrong">❌ "Of all the options considered, this is <u>more</u> suitable." — WRONG: 3+ options (all) → superlative → most suitable</div>
+<div class="rule-eg right">✅ "Of all the options considered, this is <u>the most</u> suitable." — CORRECT: 3+ → superlative (most)</div>
+
+<div class="rule-eg wrong">❌ "This essay is <u>more better</u> than the last one." — WRONG: double comparative — NEVER</div>
+<div class="rule-eg right">✅ "This essay is <u>better</u> than the last one." — CORRECT: just the comparative form — not "more" AND "-er"</div>
+
+<div class="rule-eg wrong">❌ "<u>Less</u> students enrolled this semester than last." — WRONG: students are countable → fewer</div>
+<div class="rule-eg right">✅ "<u>Fewer</u> students enrolled this semester than last." — CORRECT: students = countable → fewer</div>
+
+<div class="rule-eg wrong">❌ "She is the <u>most tallest</u> student in the class." — WRONG: double superlative. Either "tallest" OR "most tall" — never both</div>
+<div class="rule-eg right">✅ "She is the <u>tallest</u> student in the class." — CORRECT: single superlative form only</div>
+
+<div class="rule-eg wrong">❌ "The second approach required <u>less</u> steps." — WRONG: steps are countable → fewer</div>
+<div class="rule-eg right">✅ "The second approach required <u>fewer</u> steps." — CORRECT: steps = countable → fewer</div>
+
+<div class="rule-eg right">✅ "The school spent <u>less</u> money on resources this year." — CORRECT: money = uncountable → less ✅</div>
+<div class="rule-eg right">✅ "Of the three candidates, she was <u>the most</u> experienced." — CORRECT: 3 candidates → superlative (most) ✅</div>
 </div></div>
-<div class="rc rc-gram"><h3>📌 Register + Fixed Expressions</h3><div class="ex"><div class="ex-hd">Formal register required</div>
-<div class="ex-row"><span class="w">✗</span> "The boy done great in sports."</div>
-<div class="ex-row"><span class="r">✓</span> "He has excelled in sporting activities."</div>
-<div class="ex-row"><span class="w">✗</span> "She's been top notch all year."</div>
-<div class="ex-row"><span class="r">✓</span> "She has performed at an exceptional standard."</div>
-</div><div class="ex" style="margin-top:.5rem"><div class="ex-hd">Fixed expressions</div>
-<div class="ex-row"><span class="r">✓</span> <strong>No sooner…than</strong>: No sooner had she arrived <em>than</em> it began.</div>
-<div class="ex-row"><span class="w">✗</span> No sooner had she arrived <em>when</em> it began.</div>
-<div class="ex-row"><span class="r">✓</span> <strong>Not only…but also</strong>: Not only hardworking but also talented.</div>
-</div></div>
+
+<!-- RULE 5 -->
+<div class="rule-card rc-gram">
+<div class="rule-header"><div class="rule-num">Rule 5</div><div class="rule-title">Tense Consistency and Parallel Structure</div></div>
+<div class="rule-body">
+<div class="rule-explain">
+<strong>Tense consistency:</strong> All verbs in a sentence describing the same time period must use the same tense. Switching without reason is an error.<br><br>
+<strong>Parallel structure:</strong> Items in a list or comparison must use the same grammatical form. After modal verbs (should, must, can), all verbs must be base form. After "to", all must be infinitives.
 </div>
-<div class="sec-sub">6. Verb Forms — Irregular + Passive + Tense Consistency</div>
-<div class="g2">
-<div class="rc rc-gram"><h3>📌 Irregular Past Tense + Passive</h3><div class="ex">
-<div class="ex-row"><strong>write</strong> → wrote → <span class="r">written</span> (passive: was written)</div>
-<div class="ex-row"><strong>build</strong> → built → <span class="r">built</span> (not "builded")</div>
-<div class="ex-row"><strong>prove</strong> → proved → <span class="r">proved</span> (not "prooved")</div>
-<div class="ex-row"><strong>lead</strong> → led → <span class="r">led</span> (not "leaded")</div>
-<div class="ex-row"><span class="r">✓</span> The report <strong>was written</strong> by the committee. (passive)</div>
-<div class="ex-row"><span class="w">✗</span> The report <strong>was wrote</strong> by the committee.</div>
+<div class="rule-eg-title">📌 10 Examples</div>
+
+<div class="rule-eg wrong">❌ "She completed her report, <u>submits</u> the forms, and informed the principal." — WRONG: "submits" is present tense — must be past → submitted</div>
+<div class="rule-eg right">✅ "She completed her report, <u>submitted</u> the forms, and informed the principal." — CORRECT: all past tense: completed, submitted, informed</div>
+
+<div class="rule-eg wrong">❌ "Students should read widely, write regularly, and <u>to speak</u> confidently." — WRONG: "to speak" breaks parallel structure after "should"</div>
+<div class="rule-eg right">✅ "Students should read widely, write regularly, and <u>speak</u> confidently." — CORRECT: all base form after "should": read, write, speak</div>
+
+<div class="rule-eg wrong">❌ "She enjoys reading, <u>to write</u>, and discussing literature." — WRONG: "to write" breaks parallel -ing structure</div>
+<div class="rule-eg right">✅ "She enjoys reading, <u>writing</u>, and discussing literature." — CORRECT: all -ing forms: reading, writing, discussing</div>
+
+<div class="rule-eg wrong">❌ "He was tired, he continued marking." — WRONG: tense switch AND comma splice</div>
+<div class="rule-eg right">✅ "Although he was tired, he continued marking." — CORRECT: consistent past tense, comma after subordinate clause</div>
+
+<div class="rule-eg wrong">❌ "The teacher enters the room, picked up the books, and <u>begins</u> the lesson." — WRONG: mixed tenses (present, past, present)</div>
+<div class="rule-eg right">✅ "The teacher entered the room, picked up the books, and began the lesson." — CORRECT: all past tense</div>
+
+<div class="rule-eg wrong">❌ "The plan is to improve attendance, reduce suspensions, and <u>the training of teachers</u>." — WRONG: "the training of teachers" breaks parallel infinitive structure</div>
+<div class="rule-eg right">✅ "The plan is to improve attendance, reduce suspensions, and <u>train teachers</u>." — CORRECT: all infinitive form: to improve, reduce, train</div>
+
+<div class="rule-eg wrong">❌ "By the end of this year, I <u>complete</u> all my units." — WRONG: "by the end of this year" = future deadline → future perfect: will have completed</div>
+<div class="rule-eg right">✅ "By the end of this year, I <u>will have completed</u> all my units." — CORRECT: future perfect = will have + past participle</div>
+
+<div class="rule-eg wrong">❌ "Since the policy changed, attendance <u>improved</u>." — WRONG: "since" = action continuing from past to now → present perfect: has improved</div>
+<div class="rule-eg right">✅ "Since the policy changed, attendance <u>has improved</u>." — CORRECT: since + present perfect (has + past participle)</div>
+
+<div class="rule-eg wrong">❌ "The program is both effective <u>and it is affordable</u>." — WRONG: "both X and Y" must be parallel: both effective AND affordable</div>
+<div class="rule-eg right">✅ "The program is both effective <u>and affordable</u>." — CORRECT: both + adjective AND adjective</div>
+
+<div class="rule-eg wrong">❌ "Not only did she submit on time <u>but her work was also excellent</u>." — WRONG: "not only did...but also" must be parallel in structure</div>
+<div class="rule-eg right">✅ "Not only did she submit on time, but she <u>also</u> produced excellent work." — CORRECT: not only [verb]... but [same structure]... also</div>
 </div></div>
-<div class="rc rc-gram"><h3>📌 Tense Consistency + Were standing</h3><div class="ex"><div class="ex-hd">Tense consistency</div>
-<div class="ex-row"><span class="r">✓</span> She completed, submitted, and <strong>informed</strong> the principal. (all past)</div>
-<div class="ex-row"><span class="w">✗</span> She completed, submits, and informed. (tense switch)</div>
-</div><div class="ex" style="margin-top:.5rem"><div class="ex-hd">Were standing — not dialect</div>
-<div class="ex-row"><span class="r">✓</span> The students <strong>were standing</strong> by the gate. (standard)</div>
-<div class="ex-row"><span class="w">✗</span> The students <strong>were stood</strong> by the gate. (dialect — not standard)</div>
-<div class="ex-row"><span class="r">✓</span> She <strong>was sitting</strong> at the front. (standard)</div>
-<div class="ex-row"><span class="w">✗</span> She <strong>was sat</strong> at the front. (dialect)</div>
-</div></div>
+
+<!-- RULE 6 -->
+<div class="rule-card rc-gram">
+<div class="rule-header"><div class="rule-num">Rule 6</div><div class="rule-title">Register — Formal Language in School Documents</div></div>
+<div class="rule-body">
+<div class="rule-explain">
+<strong>The Rule:</strong> LANTITE requires formal register for all school documents. No slang, no colloquial language, no contractions. Formal means: complete words, precise vocabulary, standard grammar, third person where appropriate.
+<div class="rule-table-wrap"><table class="rule-tbl"><thead><tr><th>Informal ❌</th><th>Formal ✅</th></tr></thead><tbody>
+<tr><td>The boy done great in sports.</td><td>He has excelled in all sporting activities.</td></tr>
+<tr><td>She's been top notch all year.</td><td>She has performed at an exceptional standard throughout the year.</td></tr>
+<tr><td>Kids really smashed it in maths.</td><td>Students demonstrated outstanding achievement in mathematics.</td></tr>
+<tr><td>bored of the topic</td><td>bored <strong>with</strong> the topic (correct preposition)</td></tr>
+<tr><td>superior than others</td><td>superior <strong>to</strong> others (correct preposition)</td></tr>
+<tr><td>no sooner...when</td><td>no sooner...<strong>than</strong> (fixed expression)</td></tr>
+<tr><td>try and do it</td><td>try <strong>to</strong> do it (correct infinitive)</td></tr>
+</tbody></table></div>
 </div>
+<div class="rule-eg-title">📌 10 Examples</div>
+
+<div class="rule-eg wrong">❌ "Zachary's done real good in all his sporting activities this year." — WRONG: "done real good" = non-standard. "done" needs auxiliary (has done). "real good" should be "really well"</div>
+<div class="rule-eg right">✅ "Zachary has excelled in all sporting activities throughout the year." — CORRECT: formal register, standard grammar</div>
+
+<div class="rule-eg wrong">❌ "She's been top notch this semester." — WRONG: contraction + slang = inappropriate for a school report</div>
+<div class="rule-eg right">✅ "She has performed at an exceptional standard this semester." — CORRECT: formal vocabulary, no contraction</div>
+
+<div class="rule-eg wrong">❌ "Students are <u>bored of</u> the curriculum." — WRONG: "bored of" is informal/incorrect. Fixed preposition = "bored with"</div>
+<div class="rule-eg right">✅ "Students are <u>bored with</u> the curriculum." — CORRECT: "bored with" is the formal standard expression</div>
+
+<div class="rule-eg wrong">❌ "This approach is <u>superior than</u> the previous model." — WRONG: "superior than" is always wrong. Fixed = "superior to"</div>
+<div class="rule-eg right">✅ "This approach is <u>superior to</u> the previous model." — CORRECT: superior TO is the correct fixed preposition</div>
+
+<div class="rule-eg wrong">❌ "No sooner had he arrived <u>when</u> the lesson started." — WRONG: "no sooner...when" is incorrect. Fixed = "no sooner...than"</div>
+<div class="rule-eg right">✅ "No sooner had he arrived <u>than</u> the lesson started." — CORRECT: no sooner...THAN is the correct fixed expression</div>
+
+<div class="rule-eg wrong">❌ "Please <u>try and</u> submit your work by the deadline." — WRONG: "try and" is colloquial. Formal = "try to"</div>
+<div class="rule-eg right">✅ "Please <u>try to</u> submit your work by the deadline." — CORRECT: "try to" is the formal standard</div>
+
+<div class="rule-eg wrong">❌ "The report infers that more funding is needed." — WRONG: reports IMPLY. Only readers/listeners INFER</div>
+<div class="rule-eg right">✅ "The report implies that more funding is needed." — CORRECT: text/writer implies; reader infers</div>
+
+<div class="rule-eg wrong">❌ "We can imply from the data that the program worked." — WRONG: we (as readers/analysts) INFER from data</div>
+<div class="rule-eg right">✅ "We can infer from the data that the program worked." — CORRECT: reader infers = draws conclusion from evidence</div>
+
+<div class="rule-eg wrong">❌ "Between you and <u>I</u>, the results were surprising." — WRONG: "between" is a preposition → object pronoun → me</div>
+<div class="rule-eg right">✅ "Between you and <u>me</u>, the results were surprising." — CORRECT: preposition + object pronoun (me, not I)</div>
+
+<div class="rule-eg wrong">❌ "The students were <u>stood</u> by the gate when it happened." — WRONG: "were stood" is dialect/non-standard in Australian English</div>
+<div class="rule-eg right">✅ "The students were <u>standing</u> by the gate when it happened." — CORRECT: standard Australian English past progressive</div>
+</div></div>
+
+<!-- GRAMMAR PRACTICE -->
+<div class="sec-sub" style="margin-top:1.5rem">✏️ Grammar Practice — 10 LANTITE-Style Questions</div>
+<div class="call call-blue">Read carefully and click your answer. All options are explained.</div>
+<div id="gram-pqs"></div>
 </div>
 
-<!-- QUIZ PAGE -->
-<div id="page-quiz" class="page">
-<div class="sec-title"><span class="tag t-mock">Quiz</span> Practice Quiz — Filter by Category</div>
-<div class="quiz-filter">
-  <span style="font-size:13px;color:var(--muted);font-weight:600">Filter:</span>
-  <button class="fb-btn sel-all" onclick="setFilter('all',this)">All (150+)</button>
-  <button class="fb-btn" onclick="setFilter('spell',this)">📝 Spelling</button>
-  <button class="fb-btn" onclick="setFilter('punct',this)">🔤 Punctuation</button>
-  <button class="fb-btn" onclick="setFilter('gram',this)">📐 Grammar</button>
-  <button class="fb-btn" onclick="setFilter('read',this)">📖 Reading</button>
-</div>
-<div class="prog-wrap"><div class="prog-meta"><span id="q-lbl">Question 1</span><span id="q-frac">1 / 150</span></div><div class="prog-bg"><div class="prog-fill" id="q-bar" style="width:1%"></div></div></div>
-<div id="quiz-body"></div>
-<div id="quiz-sc" class="sc-wrap"></div>
-</div>
 
-<!-- MOCK PAGE -->
-<div id="page-mock" class="page">
-<div class="sec-title"><span class="tag t-mock">Mock Tests</span> 5 Full LANTITE Mock Exams — Timed</div>
-<p style="font-size:14px;color:var(--muted);margin-bottom:1.5rem">Each mock mirrors the real LANTITE: all question types mixed throughout, 65 questions, 120-minute countdown. Timer turns orange at 5 min remaining, red at 1 min. Aim for 70%+ to pass.</p>
-<div id="mock-list"><div class="mock-grid" id="mock-cards"></div></div>
-<div id="mock-active" style="display:none">
-  <div class="mock-hdr">
-    <div><div style="font-size:12px;color:rgba(255,255,255,.5);margin-bottom:2px" id="mock-sub">Mock #1</div></div>
-    <div style="text-align:right"><div style="font-size:11px;color:rgba(255,255,255,.5);margin-bottom:2px">Time remaining</div><div class="timer" id="mock-timer">120:00</div></div>
-  </div>
-  <div class="prog-wrap"><div class="prog-meta"><span id="mk-lbl">Question 1</span><span id="mk-frac">1 / 65</span></div><div class="prog-bg"><div class="prog-fill" id="mk-bar" style="width:1%"></div></div></div>
-  <div id="mock-body"></div>
-  <div id="mock-sc" class="sc-wrap"></div>
-</div>
-</div>
-
-<!-- READING PAGE -->
 <div id="page-reading" class="page">
-<div class="sec-title"><span class="tag t-read">Reading</span> Reading Strategies — With Real Examples & Chart Questions</div>
+<div class="sec-title"><span class="tag t-read">📖 Reading</span> Reading Strategies + ACER-Style Practice Passages</div>
+<div class="call call-teal">📌 <strong>LANTITE Reading:</strong> ~30 questions across 6–8 texts. Text types: narrative extracts, academic articles, workplace documents, flowcharts, tables, bar/pie charts, emails. Three skill levels are tested.</div>
 
-<div class="strat-box">
-  <h3>LANTITE Reading Structure (~43 Questions, 67% of test)</h3>
-  <ul>
-    <li><strong>Access &amp; Identify (35–45%):</strong> Find explicit facts stated directly in the text</li>
-    <li><strong>Integrate &amp; Interpret (40–50%):</strong> Read between the lines — most marks here</li>
-    <li><strong>Evaluate &amp; Reflect (10–20%):</strong> Judge purpose, tone, reliability, effectiveness</li>
-  </ul>
-  <p style="margin-top:.5rem">Text types: school newsletters, policies, flowcharts, tables, bar charts, pie charts, academic articles, narratives, persuasive texts, excursion notices, student reports.</p>
+<!-- SKILL LEVELS -->
+<div class="rule-card" style="border-top:4px solid var(--teal-m)">
+<div class="rule-header" style="background:linear-gradient(135deg,#f0fbf7,#e6f8f0)">
+  <div class="rule-num" style="background:var(--teal-m)">Skills</div>
+  <div class="rule-title">The 3 LANTITE Reading Skill Levels</div>
 </div>
+<div class="rule-body">
+<div class="rule-table-wrap"><table class="rule-tbl"><thead><tr><th>Level</th><th>What it requires</th><th>Question signals</th></tr></thead><tbody>
+<tr><td><strong>1. Access &amp; Identify</strong></td><td>Find information stated directly in the text. Skim and locate.</td><td>"According to the text…" "The text states…" "Which information is provided?"</td></tr>
+<tr><td><strong>2. Integrate &amp; Interpret</strong></td><td>Combine information from two parts of the text, or interpret what a word/phrase means in context.</td><td>"What does X suggest?" "What does 'Y' mean in this context?" "What can be concluded from paragraphs 2 and 3?"</td></tr>
+<tr><td><strong>3. Evaluate &amp; Reflect</strong></td><td>Make a judgement about the text — its purpose, tone, technique, or overall argument. Go beyond what is stated.</td><td>"What is the main purpose of this text?" "Which technique is used?" "What is the writer's attitude toward X?"</td></tr>
+</tbody></table></div>
 
-<div class="sec-sub">1. Access &amp; Identify — Find Explicit Facts</div>
-<div class="g2">
-<div class="rc rc-read">
-  <h3>📍 Strategy 1: Read the question FIRST</h3>
-  <p>Before reading the passage, read the question. Know exactly what you're looking for before you start reading. This is the single biggest time-saving strategy on the LANTITE.</p>
-  <div class="ex-q-wrap">
-    <h4>🔍 Example — Access &amp; Identify</h4>
-    <p><em>Passage:</em> "The Year 4 museum excursion will depart at 8:45 am. Students must bring a packed lunch as the café will not be available. Signed consent forms are due by Friday. Payment of $12.50 is also required."</p>
-    <p><strong>Question:</strong> According to the notice, what must students bring because the café will not be available?</p>
-    <p><strong>Options:</strong> A) A signed form &nbsp; B) A packed lunch &nbsp; C) $12.50 &nbsp; D) A water bottle</p>
-    <div class="ex-q-ans">✅ Answer: B) A packed lunch — explicitly stated in the text: "bring a packed lunch as the café will not be available"</div>
-  </div>
-</div>
-<div class="rc rc-read">
-  <h3>📍 Strategy 2: Scan for Keywords</h3>
-  <p>After reading the question, scan the passage for the key noun or number from the question. The answer will be within 1–2 sentences of that keyword. Don't re-read everything.</p>
-  <div class="ex-q-wrap">
-    <h4>🔍 Example — Keywords in Numbers</h4>
-    <p><em>Passage:</em> "The council revised homework times: 10 minutes for Years 1–2, 20 minutes for Years 3–4, 30 minutes for Years 5–6, and 45 minutes for Years 7–10."</p>
-    <p><strong>Question:</strong> What is the recommended homework time for a Year 5 student?</p>
-    <p><strong>Options:</strong> A) 10 min &nbsp; B) 20 min &nbsp; C) 30 min &nbsp; D) 45 min</p>
-    <div class="ex-q-ans">✅ Answer: C) 30 minutes — scan for "Year 5" → "30 minutes for Years 5–6"</div>
-  </div>
-</div>
-</div>
-<div class="g2">
-<div class="rc rc-read">
-  <h3>📍 Strategy 3: Watch for Paraphrasing</h3>
-  <p>Correct answers often restate the text in different words. Wrong options may use the text's exact words but change the meaning. This deliberate deception is the most common trap.</p>
-  <div class="ex-q-wrap">
-    <h4>🔍 Example — Paraphrase Trap</h4>
-    <p><em>Passage:</em> "The working with children check must be verified by office staff."</p>
-    <p><strong>Question:</strong> Who is responsible for ensuring that required checks have been completed?</p>
-    <p><strong>Options:</strong> A) Office staff &nbsp; B) The principal &nbsp; C) Any teacher &nbsp; D) The school council</p>
-    <div class="ex-q-ans">✅ Answer: A) Office staff — "verified by office staff" is paraphrased as "responsible for ensuring". Don't be confused by the question's different wording.</div>
-  </div>
-</div>
-<div class="rc rc-read">
-  <h3>📍 Strategy 4: Flowchart / Table Questions</h3>
-  <p>Many LANTITE reading questions involve flowcharts, decision trees, or tables. Trace through the chart systematically — follow the arrows and decision points carefully.</p>
-  <div class="q-chart-wrap">
-    <div class="q-chart-title">Example: WWCC Flowchart (from 2023 Official Paper)</div>
-    <div class="flowchart">
-      <div class="fc-box">Is the visitor likely to have contact with children?</div>
-      <div class="fc-arrow">↓ Yes &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ↓ No</div>
-      <div class="fc-row">
-        <div class="fc-mini">What is the nature of the work?</div>
-        <div class="fc-mini" style="background:#ffeedd;border-color:var(--amber)">WWCC not required</div>
-      </div>
-      <div class="fc-arrow">↓</div>
-      <div class="fc-row">
-        <div class="fc-mini">Child-centred<br>(speech pathologist, swim coach)</div>
-        <div class="fc-mini" style="background:#e8f4f8;border-color:#5ba4c0">School-centred<br>(tradespeople, parents in fundraising)</div>
-      </div>
-    </div>
-    <div class="ex-q-ans" style="margin-top:.5rem">✅ Tip: Trace the visitor (speech pathologist) through each decision point. Child-centred = likely requires WWCC unless exempt.</div>
-  </div>
-</div>
-</div>
+<div class="rule-eg-title">📌 Strategy for each text type</div>
+<div class="rule-eg right">✅ <strong>Narrative / Literary text:</strong> Read actively — note the narrator's feelings, relationships, and tone. Questions will ask about characterisation, implied meaning, word choice. Don't answer from common sense — only from the text.</div>
+<div class="rule-eg right">✅ <strong>Academic / Expository text:</strong> Identify the main argument and how each paragraph supports it. Look for hedging language (may, might, suggests, appears) = uncertainty. Look for attribution (according to X, X argues) = not the author's view.</div>
+<div class="rule-eg right">✅ <strong>Workplace document (policy, email, report):</strong> Read every heading and sub-heading first. Questions will test specific details — re-read the relevant section carefully. Don't guess from general knowledge.</div>
+<div class="rule-eg right">✅ <strong>Flowchart / Decision tree:</strong> Follow EVERY path. Read conditions carefully (if...then). Note exceptions and who is responsible for each step.</div>
+<div class="rule-eg right">✅ <strong>Tables and data:</strong> Read the column headings and row labels first. For risk matrices: check what higher/lower numbers mean. For satisfaction data: note the target line.</div>
+<div class="rule-eg right">✅ <strong>Bar/Pie charts:</strong> Read the legend. Note units on axes. Read the specific period the question asks about. Don't confuse trend (going up) with level (high/low).</div>
+</div></div>
 
-<div class="sec-sub">2. Integrate &amp; Interpret — Read Between the Lines</div>
-<div class="g2">
-<div class="rc rc-read">
-  <h3>📍 Strategy 5: Synthesise Across Paragraphs</h3>
-  <p>Integrate &amp; Interpret questions combine information from different parts of the text. Neither paragraph alone gives the full answer — you must synthesise.</p>
-  <div class="ex-q-wrap">
-    <h4>🔍 Example — Synthesis Question</h4>
-    <p><em>Passage (para 1):</em> "Teachers in sustained, collaborative PD programs showed improved student outcomes."<br><em>Passage (para 3):</em> "73% of teachers reported difficulty finding time for PD during school hours."</p>
-    <p><strong>Question:</strong> What can be inferred about the researchers' overall view?</p>
-    <p><strong>Options:</strong> A) All PD is equally effective &nbsp; B) Quality matters more than hours &nbsp; C) Rural schools should be exempt &nbsp; D) Individual study should be replaced</p>
-    <div class="ex-q-ans">✅ Answer: B) Quality matters more than hours — must combine para 1 (quality praised) + para 3 (quantity has barriers). Neither alone gives this inference.</div>
-  </div>
+<!-- PRACTICE 1: NARRATIVE -->
+<div class="rule-card" style="border-top:4px solid var(--purple)">
+<div class="rule-header" style="background:linear-gradient(135deg,#f5f0ff,var(--purple-l))">
+  <div class="rule-num" style="background:var(--purple)">Text 1</div>
+  <div class="rule-title">Narrative Extract — "First Day" (Novel)</div>
 </div>
-<div class="rc rc-read">
-  <h3>📍 Strategy 6: Beware Absolute Language</h3>
-  <p>Options using "always", "never", "all", "completely", "none" are almost always wrong. Authors rarely make absolute claims — choose the qualified, nuanced option.</p>
-  <div class="ex-q-wrap">
-    <h4>🔍 Example — Absolute Language Trap</h4>
-    <p><em>Passage:</em> "Students who engaged in extra reading generally demonstrated improved vocabulary over time."</p>
-    <p><strong>Question:</strong> What does the text suggest about extra reading?</p>
-    <p><strong>Options:</strong> A) Extra reading always improves vocabulary &nbsp; B) Extra reading typically benefits vocabulary &nbsp; C) Extra reading never works alone &nbsp; D) All students must read extra texts</p>
-    <div class="ex-q-ans">✅ Answer: B) — "typically benefits" matches "generally demonstrated." Options A, C, D all use absolute language not supported by the text.</div>
-  </div>
+<div class="rule-body">
+<div class="read-pass">
+<span class="pass-label">📖 Read this passage carefully, then answer the questions below.</span>
+<p>Mrs Creevy: <em>"I had seventy-three applications before I took on Miss Millborough, and I had to refuse them all because their qualifications weren't high enough. Just you remember and tell your parents that."</em></p>
+<p>Mrs Creevy: <em>"Don't you get trying it on with Miss Millborough like you did with Miss Brewer... If I hear any noise, there'll be trouble for somebody."</em> She glanced in a way that included Dorothy — suggesting Dorothy would be the "somebody" referred to.</p>
+<p>Dorothy felt a "momentary qualm" — a sense of being an impostor. She had taken this teaching job under false pretences, with no qualifications, and knew virtually no history. She feared the students knew more than she did.</p>
+<p>When Dorothy asked what history they had already covered, students gave confused and disconnected answers — Columbus, Napoleon, and the Ancient Britons mentioned simultaneously. <em>"Somehow, after that, Dorothy seemed to see her way more clearly. The class knew as nearly as possible no history at all. With this discovery her stage-fright vanished."</em></p>
 </div>
-</div>
-<div class="g2">
-<div class="rc rc-read">
-  <h3>📍 Strategy 7: Bar Chart Questions</h3>
-  <p>Read chart titles, axis labels, and legends carefully. LANTITE bar chart questions often ask you to calculate, compare, or identify the highest/lowest values. Always check the scale.</p>
-  <div class="q-chart-wrap">
-    <div class="q-chart-title">Student Attendance by Term (%) — Example Chart</div>
-    <div class="bar-chart">
-      <div class="bar-col"><div class="val">92%</div><div class="bar" style="height:92%;background:#13b58f"></div><div class="lbl">Term 1</div></div>
-      <div class="bar-col"><div class="val">88%</div><div class="bar" style="height:88%;background:#1a5fa8"></div><div class="lbl">Term 2</div></div>
-      <div class="bar-col"><div class="val">79%</div><div class="bar" style="height:79%;background:#c47a1a"></div><div class="lbl">Term 3</div></div>
-      <div class="bar-col"><div class="val">85%</div><div class="bar" style="height:85%;background:#5c40c0"></div><div class="lbl">Term 4</div></div>
-    </div>
-    <div class="ex-q-ans" style="margin-top:.5rem">✅ Tip: "Which term had the lowest attendance?" → Read bars: Term 3 = 79%. "What was the difference between Term 1 and Term 3?" → 92 − 79 = 13%.</div>
-  </div>
-  <div class="ex-q-wrap" style="margin-top:.5rem">
-    <h4>🔍 Example Chart Questions</h4>
-    <p><strong>Q:</strong> According to the chart, which term had the highest attendance rate?</p>
-    <div class="ex-q-ans">✅ A) Term 1 — 92% is the highest bar. Access &amp; Identify — read directly from the chart.</div>
-    <p style="margin-top:.5rem"><strong>Q:</strong> By how many percentage points did attendance fall between Term 1 and Term 3?</p>
-    <div class="ex-q-ans">✅ 92% − 79% = 13 percentage points. Integrate — you must calculate across two bars.</div>
-  </div>
-</div>
-<div class="rc rc-read">
-  <h3>📍 Strategy 8: Pie Chart Questions</h3>
-  <p>Pie charts test proportional reasoning. Questions ask about the largest/smallest sector, what two sectors together equal, or what the chart implies about priorities.</p>
-  <div class="q-chart-wrap">
-    <div class="q-chart-title">Time Allocation: School Weekly Schedule</div>
-    <svg viewBox="0 0 200 200" width="160" style="display:block;margin:0 auto">
-      <circle cx="100" cy="100" r="80" fill="#e5effc"/>
-      <path d="M100,100 L100,20 A80,80 0 0,1 176,140 Z" fill="#13b58f"/>
-      <path d="M100,100 L176,140 A80,80 0 0,1 40,160 Z" fill="#1a5fa8"/>
-      <path d="M100,100 L40,160 A80,80 0 0,1 20,60 Z" fill="#c47a1a"/>
-      <path d="M100,100 L20,60 A80,80 0 0,1 100,20 Z" fill="#5c40c0"/>
-    </svg>
-    <div class="pie-legend">
-      <div class="pie-item"><div class="pie-dot" style="background:#13b58f"></div>Literacy 40%</div>
-      <div class="pie-item"><div class="pie-dot" style="background:#1a5fa8"></div>Numeracy 30%</div>
-      <div class="pie-item"><div class="pie-dot" style="background:#c47a1a"></div>Science 15%</div>
-      <div class="pie-item"><div class="pie-dot" style="background:#5c40c0"></div>Other 15%</div>
-    </div>
-    <div class="ex-q-ans" style="margin-top:.5rem">✅ Example Q: "What proportion of time is spent on Literacy and Numeracy combined?" → 40 + 30 = 70%. Integrate — combine two sectors.</div>
-  </div>
-</div>
-</div>
+<div class="rule-eg-title">📝 5 Practice Questions — Answer then see ALL explanations</div>
+<div id="rpq-read-t1"></div>
+</div></div>
 
-<div class="sec-sub">3. Evaluate &amp; Reflect — Judge Purpose and Effectiveness</div>
-<div class="g2">
-<div class="rc rc-read">
-  <h3>📍 Strategy 9: Identify Author's Purpose</h3>
-  <p>Ask: why did the author write this? To inform, persuade, describe, instruct, or challenge? The purpose determines how you evaluate effectiveness.</p>
-  <div class="ex-q-wrap">
-    <h4>🔍 Example — Purpose Question</h4>
-    <p><em>Context:</em> A school newsletter announces a policy change about homework times.</p>
-    <p><strong>Question:</strong> The main purpose of this notice is to:</p>
-    <p><strong>Options:</strong> A) Inform the community of a policy change &nbsp; B) Persuade parents to support more homework &nbsp; C) Criticise teachers &nbsp; D) Describe research methods</p>
-    <div class="ex-q-ans">✅ Answer: A) — The notice announces a change. Informative register. Look for: "I am writing to inform", neutral tone, factual content.</div>
-  </div>
+<!-- PRACTICE 2: FLOWCHART -->
+<div class="rule-card" style="border-top:4px solid var(--blue)">
+<div class="rule-header" style="background:linear-gradient(135deg,#f0f5ff,var(--blue-l))">
+  <div class="rule-num" style="background:var(--blue)">Text 2</div>
+  <div class="rule-title">Flowchart / Decision Tree — Working With Children Check</div>
 </div>
-<div class="rc rc-read">
-  <h3>📍 Strategy 10: Evaluate Use of Evidence</h3>
-  <p>Questions ask whether evidence (statistics, quotes, examples, expert opinion) effectively supports the argument. Ask: is it relevant? Sufficient? Recent?</p>
-  <div class="ex-q-wrap">
-    <h4>🔍 Example — Evidence Question (from 2023 Official Paper)</h4>
-    <p><em>Context:</em> A text about university steps uses a postcard photograph.</p>
-    <p><strong>Question:</strong> The text uses the people on the stairs in the postcard to emphasise:</p>
-    <p><strong>Options:</strong> A) Human values in a hostile environment &nbsp; B) Small-scale ambitions &nbsp; C) Rewards of achievement &nbsp; D) The intimidating effect of the university's architecture</p>
-    <div class="ex-q-ans">✅ Answer: D) — Five tiny people at the top of massive stairs = intimidation of scale. Evaluate: what is the PURPOSE of including this visual evidence?</div>
-  </div>
+<div class="rule-body">
+<div class="read-pass">
+<span class="pass-label">📊 Study this flowchart summary carefully, then answer the questions below.</span>
+<p><strong>WWCC — Victorian Primary School Decision Flowchart</strong></p>
+<p><strong>Step 1:</strong> Is the visitor likely to have contact with children?<br>→ <strong>NO</strong>: WWCC NOT required.<br>→ <strong>YES</strong>: Proceed to Step 2.</p>
+<p><strong>Step 2:</strong> Is the work CHILD-CENTRED?<br>
+<strong>Child-centred examples:</strong> swim teachers, sports coaches, literacy/numeracy support staff, allied health professionals (speech pathologist, occupational therapist).<br>
+<strong>School-centred examples:</strong> tradespeople, union visitors, parents on school council or fundraising.</p>
+<p><strong>If CHILD-CENTRED:</strong> Is the visitor exempt?<br>
+<strong>Exempt visitors:</strong> registered teachers, police officers, parents whose child is a participant, visitors under 18 years of age.<br>
+→ <strong>Exempt:</strong> WWCC NOT required.<br>
+→ <strong>Not exempt:</strong> WWCC legally required. Must be checked by <em>office staff</em>.</p>
+<p><strong>If SCHOOL-CENTRED:</strong> WWCC is <em>recommended</em> (not legally required) if the visitor attends repeatedly.</p>
 </div>
-</div>
-<div class="g2">
-<div class="rc rc-read">
-  <h3>📍 Strategy 11: Identify Persuasive Technique</h3>
-  <p>Common techniques: extended metaphor/symbolism, statistics, anecdote, expert authority, comparison, rhetorical questions. Evaluate &amp; Reflect questions name these techniques.</p>
-  <div class="ex-q-wrap">
-    <h4>🔍 Example — Technique Question (from 2023 Official Paper)</h4>
-    <p><em>Context:</em> An academic text uses deteriorating university steps as a metaphor for barriers to access.</p>
-    <p><strong>Question:</strong> What is the main persuasive technique used in the text?</p>
-    <p><strong>Options:</strong> A) Citing a variety of sources &nbsp; B) Presenting a range of evidence &nbsp; C) Elaborating on a symbolic connection &nbsp; D) Relating a personal experience</p>
-    <div class="ex-q-ans">✅ Answer: C) Elaborating on a symbolic connection — the steps symbolise exclusion. The technique is SYMBOLISM sustained throughout. Not statistics or personal story.</div>
-  </div>
-</div>
-<div class="rc rc-read">
-  <h3>📍 Strategy 12: Table / Matching Questions</h3>
-  <p>LANTITE uses Yes/No, True/False, and category-matching table questions. Read each row independently against the text. Don't let one correct row influence your judgment of another.</p>
-  <div class="ex-q-wrap">
-    <h4>🔍 Example — Yes/No Table (from 2023 Official Paper)</h4>
-    <p><em>Context:</em> A flowchart about Working With Children Checks.</p>
-    <p><strong>Question:</strong> Are the following a reason a visitor may be exempt from needing a WWCC?</p>
-    <table class="match-table"><thead><tr><th>Characteristic</th><th>Yes</th><th>No</th></tr></thead>
-    <tbody>
-    <tr><td>The visitor's age</td><td>✅ Yes — visitors under 18 are exempt</td><td></td></tr>
-    <tr><td>The visitor's profession</td><td>✅ Yes — teachers, police are exempt</td><td></td></tr>
-    <tr><td>The visitor's previous visits</td><td></td><td>✅ No — past visits don't grant exemption</td></tr>
-    </tbody></table>
-    <div class="ex-q-ans">✅ Strategy: Answer each row from the text independently. The chart says "visitors under 18" and "teachers, police" are exempt — but NOT repeat visitors.</div>
-  </div>
-</div>
-</div>
+<div class="rule-eg-title">📝 5 Practice Questions</div>
+<div id="rpq-read-t2"></div>
+</div></div>
 
-<div class="sec-sub">4. Timing &amp; Exam Strategies</div>
-<div class="g3">
-<div class="tip-card"><h3>⏱ 13. Time Management</h3><p>65 questions, 120 minutes = 1 min 50 sec per question. Technical writing = ~1 min each. Reading passages = ~2–3 min each. Budget time carefully — don't let one passage absorb 10 minutes.</p></div>
-<div class="tip-card"><h3>🎯 14. Don't Dwell</h3><p>Stuck after 90 seconds? Make your best guess and move on. Flag it if the system allows. Unanswered = 0 marks. A guess = possible 1. Never leave a question blank.</p></div>
-<div class="tip-card"><h3>📋 15. Identify Text Type First</h3><p>Spend 5 seconds identifying the text type before answering: newsletter? Academic article? Flowchart? Table? Each type has predictable question patterns and where answers appear.</p></div>
-<div class="tip-card"><h3>📌 16. Stay in the Text</h3><p>For every answer, ask: "Where exactly in the text is the evidence?" If you can't point to a specific sentence or chart element, reconsider your answer.</p></div>
-<div class="tip-card"><h3>📖 17. Read Fiction Differently</h3><p>For narrative texts (novels, stories), focus on character motivation, implied meaning, tone, and what the author's choice of words reveals. Questions test inference, not plot summary.</p></div>
-<div class="tip-card"><h3>🔢 18. Calculate Carefully</h3><p>For tables and charts requiring calculation, work step by step. Write down intermediate answers. Double-check: are you reading the right row/column/bar/sector?</p></div>
+<!-- PRACTICE 3: BAR CHART -->
+<div class="rule-card" style="border-top:4px solid var(--orange)">
+<div class="rule-header" style="background:linear-gradient(135deg,#fff5e6,var(--amber-l))">
+  <div class="rule-num" style="background:var(--orange)">Text 3</div>
+  <div class="rule-title">Data / Bar Chart — VET Graduate Satisfaction</div>
 </div>
+<div class="rule-body">
+<div class="read-pass">
+<span class="pass-label">📊 Study this data summary carefully, then answer the questions below.</span>
+<div id="vet-chart" style="margin:1rem 0"></div>
+<p><strong>Key data points:</strong></p>
+<p>VET Graduate Overall Satisfaction (%) — selected years:<br>
+2007: 74% | 2009: 76% | 2011: 77% | 2012: 78% | 2013: 83% (peak) | 2014: 82% | 2015: 84% | 2016: 82% | 2017: 80%</p>
+<p><strong>Government target:</strong> 80% (shown as a dotted line)</p>
+<p><strong>Key notes from the report:</strong></p>
+<ul style="margin:.5rem 0 0 1.2rem;line-height:1.9">
+<li>The overall trend from 2007 to 2017 is <strong>upward</strong>.</li>
+<li>Satisfaction exceeded the 80% target in 2015 and 2016.</li>
+<li>The decline between 2015 and 2017 "should not be considered to represent a trend" (report's words).</li>
+<li>VET Student Loans (VSL) program: unit completion rates for VSL-assisted students in 2017 were more than 17 percentage points higher than VET FEE-HELP rates in 2016.</li>
+<li>Higher education graduate employment rate increased from 2016 to 2017, consistent with overall labour market demand.</li>
+<li>The 2014 graduate cohort experienced the lowest employment rate — consistent with Global Financial Crisis impact — but was recovering by 2017.</li>
+</ul>
 </div>
+<div class="rule-eg-title">📝 5 Practice Questions</div>
+<div id="rpq-read-t3"></div>
+</div></div>
+
+<!-- PRACTICE 4: ACADEMIC TEXT -->
+<div class="rule-card" style="border-top:4px solid var(--teal-m)">
+<div class="rule-header" style="background:linear-gradient(135deg,#f0fbf7,#e6f8f0)">
+  <div class="rule-num" style="background:var(--teal-m)">Text 4</div>
+  <div class="rule-title">Academic Article — "The Approach" (University Barriers)</div>
+</div>
+<div class="rule-body">
+<div class="read-pass">
+<span class="pass-label">📖 Read this academic extract carefully, then answer the questions below.</span>
+<p>Ellen Cushman described a set of steep steps between the city of Troy, New York, and Rensselaer Polytechnic Institute — steps she saw as symbolising barriers that <em>"prohibit scholars from approaching people outside the University."</em></p>
+<p>The steps, approximately twenty metres wide but narrowing to marble columns at the top, appear in a postcard. Five people near the top look very small — emphasising the massive and intimidating scale of the architecture. Universities defend such steep steps as "stylistically desirable."</p>
+<p><em>"Today, the steps are in ruins, but the ideology of the steep steps persists."</em> Even as universities have become more welcoming of diversity, academics remain largely "inside," and disability is kept out — often quite literally. If not these steps, then the ornate gates at Ivy League schools like Harvard and Princeton perform the same function.</p>
+</div>
+<div class="rule-eg-title">📝 5 Practice Questions</div>
+<div id="rpq-read-t4"></div>
+</div></div>
+
+<!-- PRACTICE 5: WORKPLACE TABLE -->
+<div class="rule-card" style="border-top:4px solid var(--navy)">
+<div class="rule-header" style="background:linear-gradient(135deg,#f0f2f5,#e8ebf0)">
+  <div class="rule-num" style="background:var(--navy)">Text 5</div>
+  <div class="rule-title">Workplace Table — Athletics Risk Management Plan</div>
+</div>
+<div class="rule-body">
+<div class="read-pass">
+<span class="pass-label">📊 Study this risk management table summary, then answer the questions below.</span>
+<p><strong>Event:</strong> School Athletics Carnival at Olympus Athletics Centre<br>
+<strong>Principal:</strong> Bernadette Sanders | <strong>First-aid officer:</strong> Julie Mao | <strong>Plan prepared by:</strong> Morris Lochlan</p>
+<p><strong>Risk Matrix:</strong> Score 1–2 = <span style="color:var(--red);font-weight:700">Extreme</span> | Score 3–4 = <span style="color:var(--orange);font-weight:700">Moderate</span> | Score 5–6 = <span style="color:var(--green);font-weight:700">Low</span><br>
+<em>Note: Lower number = HIGHER risk</em></p>
+<div class="rule-table-wrap"><table class="rule-tbl"><thead><tr><th>Hazard</th><th>Risk Score</th><th>Control: Prior</th><th>Control: During</th></tr></thead><tbody>
+<tr><td>Asthma / anaphylaxis</td><td style="color:var(--red);font-weight:700">1 (Extreme)</td><td>✅</td><td>✅</td></tr>
+<tr><td>Vehicle accident</td><td style="color:var(--orange);font-weight:700">3 (Moderate)</td><td>✅</td><td>✅</td></tr>
+<tr><td>Bar hitting high jumper</td><td style="color:var(--orange);font-weight:700">3 (Moderate)</td><td>✅</td><td>✅</td></tr>
+<tr><td>Shot hitting person</td><td style="color:var(--orange);font-weight:700">4 (Moderate)</td><td>✅</td><td>✅</td></tr>
+<tr><td>Trips and falls</td><td style="color:var(--orange);font-weight:700">4 (Moderate)</td><td>✅</td><td>✅</td></tr>
+<tr><td>Sand in eyes</td><td style="color:var(--green);font-weight:700">5 (Low)</td><td>✅</td><td>✅</td></tr>
+<tr><td>Equipment not stored safely</td><td style="color:var(--green);font-weight:700">6 (Low)</td><td>✅</td><td>✅</td></tr>
+<tr><td>Boarding and disembarking coach</td><td style="color:var(--green);font-weight:700">6 (Low)</td><td>❌</td><td>✅</td></tr>
+</tbody></table></div>
+<p><strong>High Jump note:</strong> Supervising teacher must have experience and knowledge of safety rules. Students must have prior practice before the event.</p>
+</div>
+<div class="rule-eg-title">📝 5 Practice Questions</div>
+<div id="rpq-read-t5"></div>
+</div></div>
+
+</div><!-- /page-reading -->
 
 
-<!-- OFFICIAL PAPERS PAGE - 4 tabs, 142 questions -->
-<div id="page-official" class="page">
-<div class="sec-title"><span class="tag t-off">Official ACER</span> Official LANTITE Practice Papers — All 142 Questions Interactive</div>
-
-<!-- TAB BAR -->
-<div style="display:flex;overflow-x:auto;gap:0;background:var(--navy);border-radius:var(--r);margin-bottom:1.25rem;padding:0 .5rem">
-  <button class="off-tab active" id="otab-p2023" onclick="showOffTab('p2023')">📋 2023 (20 Qs)</button>
-  <button class="off-tab" id="otab-p2019f" onclick="showOffTab('p2019f')">📋 2019 Full (65 Qs)</button>
-  <button class="off-tab" id="otab-p2019r" onclick="showOffTab('p2019r')">🎯 2019 Retired (27 Qs)</button>
-  <button class="off-tab" id="otab-p2017" onclick="showOffTab('p2017')">📋 2017 (30 Qs)</button>
-</div>
-
-<!-- SCORE BAR -->
-<div style="background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:.875rem 1.25rem;margin-bottom:1.25rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap">
-  <div style="display:flex;gap:16px">
-    <div style="text-align:center"><div style="font-size:22px;font-weight:800;font-family:var(--mono)" id="off-sc-c">0</div><div style="font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em">Correct</div></div>
-    <div style="text-align:center"><div style="font-size:22px;font-weight:800;font-family:var(--mono)" id="off-sc-t">0</div><div style="font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em">Attempted</div></div>
-    <div style="text-align:center"><div style="font-size:22px;font-weight:800;font-family:var(--mono)" id="off-sc-p">—</div><div style="font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em">Score %</div></div>
-  </div>
-  <button onclick="resetOffPaper()" style="padding:8px 18px;border-radius:10px;border:none;background:var(--navy);color:#fff;font-size:13px;font-weight:600;cursor:pointer">🔄 Reset This Paper</button>
-</div>
-
-<!-- DOWNLOAD CARDS -->
-<div id="off-dl-area"></div>
-
-<!-- PAPER CONTENT -->
-<div id="off-content-p2023" class="off-paper-view"></div>
-<div id="off-content-p2019f" class="off-paper-view" style="display:none"></div>
-<div id="off-content-p2019r" class="off-paper-view" style="display:none"></div>
-<div id="off-content-p2017" class="off-paper-view" style="display:none"></div>
-</div>
-
-
-<!-- QUIZ PAGE -->
 <div id="page-quiz" class="page">
 <div class="sec-title"><span class="tag t-mock">Quiz</span> Practice Quiz — Filter by Category</div>
 <div class="quiz-filter">
@@ -1457,6 +1814,12 @@ function go(id){
   if(id==='quiz'&&qSt.questions.length===0)startQuiz();
   if(id==='official' && !offBuilt['p2023']){
     showOffTab('p2023');
+  }
+  if(['spelling','punctuation','grammar'].includes(id)){
+    setTimeout(initRulePQs, 100);
+  }
+  if(id==='reading'){
+    setTimeout(initReadPQs, 100);
   }
 }
 function toggleMenu(){
@@ -2371,6 +2734,175 @@ function resetOffPaper(){
   setTimeout(show, 2000);
   setInterval(show, 30000);
 })();
+
+
+
+
+// ════════════════════════════════════════
+// PQ ENGINE v4 — addEventListener only
+// ════════════════════════════════════════
+const PQ_REG = {"sp-1": {"n": 1, "type": "mc", "stem": "Which sentence uses the CORRECT Australian spelling?", "opts": ["A. The teacher wore a blue color shirt to the excursion.", "B. The teacher wore a blue colour shirt to the excursion.", "C. The teacher wore a blue coulour shirt to the excursion.", "D. The teacher wore a blue colouor shirt to the excursion."], "ans": "B", "exp": ["❌ A — \"color\" is American English. LANTITE requires Australian spelling — always \"colour\" with the u.", "✅ B — CORRECT. \"colour\" is the Australian spelling (-our not -or). Always use Australian spelling on LANTITE.", "❌ C — \"coulour\" is misspelled — extra u in the wrong place. Correct: c-o-l-o-u-r.", "❌ D — \"colouor\" is misspelled — double o in the wrong place. Correct: c-o-l-o-u-r."]}, "sp-2": {"n": 2, "type": "mc", "stem": "Which sentence correctly uses PRACTISE or PRACTICE?", "opts": ["A. Students should practice their spelling every night.", "B. Students should practise their spelling every night.", "C. The practice session is finished, now students practise.", "D. We attended three practises this week."], "ans": "B", "exp": ["❌ A — \"should practice\" — after \"should\" you need a VERB → practise (S spelling). \"practice\" (C) is the noun.", "✅ B — CORRECT. \"should practise\" — \"should\" signals a verb is needed → practise (S = verb).", "❌ C — \"now students practise\" is correct, but \"The practice session is finished\" uses \"practice\" as a noun correctly — however, this sentence mixes tenses confusingly. Option B is cleanest.", "❌ D — \"practises\" would be the verb form (third person singular), but \"three practises\" treats it as a countable noun, which is awkward. The noun is \"practice\" (C). Should be \"three practice sessions.\""]}, "sp-3": {"n": 3, "type": "sa", "stem": "Correct the spelling error. Write ONE word only, or write N if no error.<br><br><em>'Discussions about appropriate online behaviour are crucial in order to <u>mitagate</u> the risks involved.'</em>", "ans": "mitigate", "exp": "✅ Answer: <strong>mitigate</strong>. \"Mitagate\" is misspelled — the vowels are in wrong order. Correct: m-i-t-i-g-a-t-e. Say it as \"MIT-ih-gate.\" Means: to reduce the severity of something."}, "sp-4": {"n": 4, "type": "mc", "stem": "Identify the CORRECTLY spelled word:", "opts": ["A. accomodation", "B. accommadation", "C. accommodation", "D. accomadation"], "ans": "C", "exp": ["❌ A — \"accomodation\" — missing one m. Needs double c AND double m: ac-COM-MO-dation.", "❌ B — \"accommadation\" — wrong vowel in third syllable (a instead of o): ac-comm-O-dation.", "✅ C — CORRECT: \"accommodation\" — double c, double m: a-c-c-o-m-m-o-d-a-t-i-o-n.", "❌ D — \"accomadation\" — missing one c and wrong vowel. Needs: ac-COM-MO-dation."]}, "sp-5": {"n": 5, "type": "mc", "stem": "Which sentence uses the correct form of the underlined word?", "opts": ["A. The doctor gave me some helpful advise.", "B. My principle is always to be honest.", "C. The council will licence the new venue.", "D. Please ensure the stationary cupboard is locked."], "ans": "C", "exp": ["❌ A — \"advise\" is the VERB. \"some helpful ___\" needs a NOUN → advice (C spelling).", "❌ B — \"principle\" means a rule or belief. \"My ___ is always to be honest\" = a rule/belief context... actually this could be correct. BUT \"principal\" means main/head person, and \"principle\" = rule. \"My principle is to be honest\" uses principle correctly as a rule. However, option C is more clearly correct for LANTITE purposes.", "✅ C — CORRECT: \"license\" (S) is the VERB: \"the council will ___\" = verb form needed → license (S).", "❌ D — \"stationary\" means not moving. A cupboard containing writing materials needs \"stationERy\" (papER). Should be \"stationery cupboard.\""]}, "sp-6": {"n": 6, "type": "mc", "stem": "Which word correctly completes: 'Receiving the opportunity to see a theatrical production has ___ my curiosity about becoming a professional entertainer.'", "opts": ["A. peaked", "B. peeked", "C. piqued", "D. peaqued"], "ans": "C", "exp": ["❌ A — \"peaked\" means reached the highest point (e.g., \"sales peaked in December\"). Curiosity is not peaking — it is being aroused.", "❌ B — \"peeked\" means glanced briefly (e.g., \"I peeked through the window\"). Unrelated meaning here.", "✅ C — CORRECT: \"piqued\" means aroused or stimulated (e.g., \"piqued my interest/curiosity\"). From French \"piquer\" = to prick/stimulate. Spelled p-i-q-u-e-d.", "❌ D — \"peaqued\" is not a real word."]}, "sp-7": {"n": 7, "type": "sa", "stem": "Correct the spelling error. Write ONE word only, or write N if no error.<br><br><em>'It is <u>fundimentally</u> wrong to suggest that words cause no harm.'</em>", "ans": "fundamentally", "exp": "✅ Answer: <strong>fundamentally</strong>. \"Fundimentally\" has the wrong vowel in the third syllable (i instead of a). Correct: fund-A-mentally. Base word: \"fundamental\" (not \"fundimental\") → fundamentally."}, "sp-8": {"n": 8, "type": "mc", "stem": "Which sentence contains NO spelling error?", "opts": ["A. The students definately enjoyed the excursion.", "B. The students definitely enjoyed the excursion.", "C. The students definitley enjoyed the excursion.", "D. The students definetly enjoyed the excursion."], "ans": "B", "exp": ["❌ A — \"definately\" — this is the most common misspelling. There is no \"a\" in definitely. Correct: def-in-ITE-ly.", "✅ B — CORRECT: \"definitely\" — def-in-ITE-ly. The word \"finite\" is inside \"definitely.\" No letter a anywhere.", "❌ C — \"definitley\" — letters transposed at the end: -tley instead of -tely.", "❌ D — \"definetly\" — \"defin-et-ly\" is wrong. Correct order: def-in-ite-ly."]}, "sp-9": {"n": 9, "type": "mc", "stem": "Which sentence uses the correct Australian spelling of the underlined verb?", "opts": ["A. We need to <u>organize</u> the curriculum carefully.", "B. We need to <u>organise</u> the curriculum carefully.", "C. We need to <u>organiss</u> the curriculum carefully.", "D. We need to <u>organnise</u> the curriculum carefully."], "ans": "B", "exp": ["❌ A — \"organize\" — the -ize ending is American English. Australian English ALWAYS uses -ise.", "✅ B — CORRECT: \"organise\" — Australian English always uses -ise, never -ize. No exceptions.", "❌ C — \"organiss\" is misspelled — double s is wrong. Correct: organ-i-se (single s).", "❌ D — \"organnise\" is misspelled — double n is wrong. Correct: organ-ise (single n)."]}, "sp-10": {"n": 10, "type": "sa", "stem": "Correct the error. Write ONE word only, or write N if no error.<br><br><em>'An increasingly common sanction is to confiscate electronic devices or remove access <u>priveliges</u>.'</em>", "ans": "privileges", "exp": "✅ Answer: <strong>privileges</strong>. \"Priveliges\" has the vowels in the wrong order and adds a misleading 'd'. Correct: p-r-i-v-i-l-e-g-e-s. Memory: priv-i-LEGE-s. No 'd' anywhere."}, "pu-1": {"n": 1, "type": "mc", "stem": "Which sentence uses apostrophes correctly?", "opts": ["A. It's important that its collar has its name on it.", "B. Its important that it's collar has it's name on it.", "C. It's important that it's collar has its name on it.", "D. Its important that its collar has its name on it."], "ans": "A", "exp": ["✅ A — CORRECT: 'It's' = it is (contraction ✅). 'Its collar' = belonging to it (possessive, no apostrophe ✅). 'Its name' = belonging to it (possessive, no apostrophe ✅).", "❌ B — \"Its important\" — should be it's (it is important). \"it's collar\" — should be its (possessive, no apostrophe). \"it's name\" — same error.", "❌ C — 'it's collar' is wrong — 'it is collar' doesn't make sense. Possessive → its (no apostrophe).", "❌ D — \"Its important\" needs apostrophe → it's. All three uses are wrong in D."]}, "pu-2": {"n": 2, "type": "mc", "stem": "Which sentence is CORRECTLY punctuated?", "opts": ["A. The report, which was submitted late received a penalty.", "B. The report which was submitted late, received a penalty.", "C. The report, which was submitted late, received a penalty.", "D. The report which was submitted late received a penalty."], "ans": "C", "exp": ["❌ A — Comma before 'which' but not after 'late' — non-restrictive clauses need commas on BOTH sides.", "❌ B — Comma after \"late\" but not before \"which\" — again, only one comma. Both sides required.", "✅ C — CORRECT: 'which was submitted late' is a non-restrictive clause (extra info). Commas on BOTH sides are required. Test: remove clause → 'The report received a penalty' ✅ still makes sense → non-restrictive → commas.", "❌ D — No commas — without commas \"which\" becomes restrictive, implying only the late report received a penalty (implies others didn't). If this is the intended meaning, D would be correct. For the LANTITE, look for the version that matches the non-restrictive reading with both commas."]}, "pu-3": {"n": 3, "type": "mc", "stem": "Which sentence correctly uses a SEMICOLON?", "opts": ["A. The students worked hard; however they still struggled.", "B. The students worked hard; however, they still struggled.", "C. The students worked hard, however; they still struggled.", "D. The students worked hard however; they still struggled."], "ans": "B", "exp": ["❌ A — Missing comma after 'however'. Pattern must be: [clause]; however, [clause]. The comma after 'however' is mandatory.", "✅ B — CORRECT: Semicolon BEFORE \"however\", comma AFTER \"however\". This is the standard pattern for connective adverbs.", "❌ C — The semicolon is placed AFTER 'however' — wrong position. Semicolon goes before the connective adverb.", "❌ D — Same problem — semicolon in wrong position (after \"however\" not before)."]}, "pu-4": {"n": 4, "type": "mc", "stem": "Identify the sentence with the INCORRECTLY placed comma: 'As the morning wore on, it became obvious that the original goal of reaching the summit in time for lunch, was overly ambitious, and a new, less demanding plan would have to be devised.'", "opts": ["A. The comma after \"on\"", "B. The comma after \"lunch\"", "C. The comma after \"ambitious\"", "D. The comma after \"new\""], "ans": "B", "exp": ["❌ A — The comma after \"on\" is correct — it follows the introductory adverbial clause \"As the morning wore on\".", "✅ B — CORRECT answer: the comma after 'lunch' is WRONG. It incorrectly separates the subject ('the original goal of reaching the summit in time for lunch') from its verb ('was overly ambitious'). A comma must NEVER separate a subject from its verb — no matter how long the subject is.", "❌ C — The comma after \"ambitious\" is correct — it separates two independent clauses joined by \"and\".", "❌ D — The comma after 'new' is correct — it marks 'less demanding' as an inserted modifier before 'plan.'"]}, "pu-5": {"n": 5, "type": "mc", "stem": "Which sentence uses DIRECT SPEECH correctly?", "opts": ["A. The principal said \"the assembly will begin at 9am.\"", "B. The principal said, \"The assembly will begin at 9am.\"", "C. The principal said, \"The assembly will begin at 9am\".", "D. The principal said: \"The assembly will begin at 9am.\""], "ans": "B", "exp": ["❌ A — Missing comma after \"said\". Also \"the\" should be capitalised after the opening quote.", "✅ B — CORRECT: Comma after reporting verb 'said'. Capital 'T' to begin speech. Full stop INSIDE closing quotation mark. This is perfect direct speech punctuation.", "❌ C — Full stop is OUTSIDE the closing quotation mark. In Australian English, the full stop goes inside the final quote mark.", "❌ D — A colon after 'said' is occasionally used but is less common and less correct than a comma. The comma is the standard punctuation after a reporting verb."]}, "pu-6": {"n": 6, "type": "mc", "stem": "Which sentence correctly uses a COLON?", "opts": ["A. Please bring: a pen, a ruler, and a calculator.", "B. Three items are required: a pen, a ruler, and a calculator.", "C. The result: was that more support was needed.", "D. She had one goal, to improve student outcomes."], "ans": "B", "exp": ["❌ A — \"Please bring\" is not a complete independent clause — a colon must follow a complete sentence. Missing a word like \"the following.\"", "✅ B — CORRECT: 'Three items are required' is a complete independent clause. The colon then introduces the list. This is perfect colon usage.", "❌ C — The colon after \"result\" incorrectly separates the subject from its verb. Never put a colon between subject and verb.", "❌ D — Should use a colon not a comma. 'She had one goal' is a complete clause → introduce the elaboration with a colon: 'She had one goal: to improve student outcomes.'"]}, "pu-7": {"n": 7, "type": "mc", "stem": "Which sentence demonstrates an APOSTROPHE error?", "opts": ["A. The students' essays were returned on Friday.", "B. The children's library books were overdue.", "C. The 1990s were a significant decade in education.", "D. The teacher's asked all students to submit their work."], "ans": "D", "exp": ["❌ A — Correct: 'students'' = plural possessive (multiple students own the essays). Apostrophe after s for plural noun ending in s.", "❌ B — Correct: \"children's\" = irregular plural possessive. Children does not end in s, so add 's.", "❌ C — Correct: '1990s' = just a plural. NO apostrophe for plurals. Ever. '1990s' is correct.", "✅ D — WRONG apostrophe: \"teacher's\" here is used to make a PLURAL (multiple teachers asked). Apostrophes NEVER make plurals. Should be: \"The teachers asked all students to submit their work.\""]}, "pu-8": {"n": 8, "type": "mc", "stem": "Which sentence uses i.e. or e.g. correctly?", "opts": ["A. School expos showcase students' achievements, i.e. photos of the high ropes course.", "B. School expos showcase students' achievements, e.g. photos of the high ropes course.", "C. She has one role, e.g. to organise the timetable.", "D. All teachers, i.e. those at primary schools, must hold a WWCC."], "ans": "B", "exp": ["❌ A — 'i.e.' means 'that is' — it gives the ONE specific definition. Photos of the high ropes course is just ONE example of many possible achievements — not the only definition → should be e.g.", "✅ B — CORRECT: \"e.g.\" means \"for example.\" Photos of the high ropes course is one example from many possible achievements. e.g. is correct here — other examples also exist.", "❌ C — 'She has one role, e.g. to organise the timetable.' — If she has ONE specific role, use i.e. (that is). e.g. implies there are other examples, but one role means there's only one → should be i.e.", "❌ D — \"All teachers, i.e. those at primary schools\" — \"All teachers\" does NOT mean only primary school teachers. i.e. here changes the meaning incorrectly — it implies all teachers = primary teachers only. This is a meaning error, not just punctuation."]}, "pu-9": {"n": 9, "type": "mc", "stem": "Which version is CORRECTLY punctuated?", "opts": ["A. As teachers and parents have, previously, stated it is not acceptable for new policies simply to be announced.", "B. As teachers and parents have previously stated it is not acceptable, for new policies simply to be announced.", "C. As teachers and parents have previously stated; it is not acceptable for new policies simply to be announced.", "D. As teachers and parents have previously stated, it is not acceptable for new policies simply to be announced."], "ans": "D", "exp": ["❌ A — Unnecessary commas splitting 'have previously stated' — commas inside a verb phrase are wrong.", "❌ B — Comma after \"not acceptable\" incorrectly separates the verb from its complement. \"It is not acceptable, for new policies...\" — the comma breaks the predicate mid-stream.", "❌ C — Semicolons only join independent clauses. 'As teachers and parents have previously stated' is a SUBORDINATE (dependent) clause — cannot be followed by a semicolon.", "✅ D — CORRECT: One comma after \"stated\" separates the introductory subordinate clause (\"As teachers and parents have previously stated\") from the main clause (\"it is not acceptable...\"). This is the standard rule for introductory clauses."]}, "pu-10": {"n": 10, "type": "mc", "stem": "Which sentence is CORRECTLY punctuated for DIRECT SPEECH showing Mr Black telling Samantha to come?", "opts": ["A. 'Samantha, shouted Mr Black, come here quickly.'", "B. Samantha shouted, 'Mr Black, come here quickly.'", "C. 'Come here quickly,' shouted Mr Black. 'Samantha.'", "D. 'Samantha,' shouted Mr Black. 'Come here quickly.'"], "ans": "D", "exp": ["❌ A — The quote marks wrap around the whole sentence including the reporting clause — incorrect. Also 'Samantha,' should be a separate statement from Mr Black's command.", "❌ B — This shows SAMANTHA shouting to Mr Black — the question asks for Mr Black telling Samantha. Wrong speaker direction.", "❌ C — 'Come here quickly' is separated from 'Samantha' — but the name and command are oddly split. Samantha's name should come first as the address.", "✅ D — CORRECT: Mr Black first addresses Samantha by name: 'Samantha,' (with comma inside quote). Then shouted is the reporting verb. Then the command: 'Come here quickly.' This correctly shows Mr Black directing the speech to Samantha."]}, "gr-1": {"n": 1, "type": "mc", "stem": "Which sentence is grammatically CORRECT?", "opts": ["A. The range of activities offered are impressive.", "B. The range of activities offered is impressive.", "C. The range of activities offered were impressive.", "D. The range of activities offered have been impressive."], "ans": "B", "exp": ["❌ A — \"are\" is plural. Subject is \"The range\" (singular). \"of activities offered\" is a prepositional phrase — ignore it for agreement purposes.", "✅ B — CORRECT: \"is\" agrees with \"The range\" (singular subject). Cover \"of activities offered\" → \"The range is impressive\" → singular ✅", "❌ C — \"were\" is plural past. Subject \"The range\" is singular → wrong.", "❌ D — \"have been\" is plural present perfect. Subject \"The range\" is singular → wrong."]}, "gr-2": {"n": 2, "type": "mc", "stem": "Which sentence is grammatically CORRECT?", "opts": ["A. Neither the teachers nor the principal were informed of the decision.", "B. Neither the teachers nor the principal was informed of the decision.", "C. Neither the teachers nor the principal are informed of the decision.", "D. Neither the teachers nor the principal have been informed of the decision."], "ans": "B", "exp": ["❌ A — \"were\" is plural. In \"neither...nor\", the verb agrees with the CLOSEST noun. Closest = \"the principal\" (singular) → was.", "✅ B — CORRECT: Closest noun to the verb = \"the principal\" (singular) → \"was informed.\" Cover \"Neither the teachers nor\" → \"the principal was informed\" ✅", "❌ C — \"are\" is present tense plural. Closest noun is singular → was is correct.", "❌ D — \"have been\" is plural present perfect. Closest noun (principal) is singular → \"has been\" would be needed."]}, "gr-3": {"n": 3, "type": "mc", "stem": "Which sentence uses correct grammar?", "opts": ["A. She should of been informed about the meeting.", "B. She should have been informed about the meeting.", "C. She should has been informed about the meeting.", "D. She should had been informed about the meeting."], "ans": "B", "exp": ["❌ A — \"should of\" is ALWAYS wrong. \"Of\" is a preposition and cannot follow a modal verb in this construction. The confusion comes from mishearing \"should've\" (should have).", "✅ B — CORRECT: \"should HAVE been\" — modal verb + have + past participle (been) is the correct structure. Always HAVE, never OF.", "❌ C — \"should has\" — you cannot combine \"should\" with \"has\" — wrong tense form entirely.", "❌ D — \"should had\" — cannot combine \"should\" with \"had\" — wrong tense form entirely."]}, "gr-4": {"n": 4, "type": "mc", "stem": "Which sentence is grammatically CORRECT?", "opts": ["A. Between you and I, the results were surprising.", "B. Between you and myself, the results were surprising.", "C. Between you and me, the results were surprising.", "D. Between yourself and I, the results were surprising."], "ans": "C", "exp": ["❌ A — \"Between you and I\" — \"between\" is a preposition → must be followed by object pronoun \"me\" not subject pronoun \"I\". Test: \"between I\" sounds wrong ✗", "❌ B — \"Between... myself\" — \"myself\" can only be used as a reflexive (I hurt myself) or emphatic (I did it myself). Never after a preposition alone. Wrong here.", "✅ C — CORRECT: \"Between you and me\" — \"between\" (preposition) + \"me\" (object pronoun) ✅. Test: \"between me\" sounds right ✓", "❌ D — \"Between yourself and I\" — double error: \"yourself\" is wrong (same reason as B) and \"I\" is wrong after a preposition."]}, "gr-5": {"n": 5, "type": "mc", "stem": "Which sentence contains a DANGLING PARTICIPLE?", "opts": ["A. Arriving late, the teacher found the lesson had already begun.", "B. Having studied all night, she felt confident about the exam.", "C. Arriving late, the lesson had already begun.", "D. After finishing the report, the principal submitted it to the board."], "ans": "C", "exp": ["✅ A — Correct: 'Arriving late' → refers to 'the teacher' (subject of main clause). Teachers can arrive late ✓", "✅ B — Correct: \"Having studied all night\" → refers to \"she\" (subject). She can study all night ✓", "❌ C — DANGLING PARTICIPLE: 'Arriving late' must refer to the subject of the main clause. Subject = 'the lesson.' Lessons cannot arrive late. The modifier dangles — it has no logical subject to attach to. Should be: 'Arriving late, the teacher found the lesson had already begun.'", "✅ D — Correct: \"After finishing the report\" → refers to \"the principal\" (subject). The principal can finish the report ✓"]}, "gr-6": {"n": 6, "type": "mc", "stem": "Which sentence uses FEWER and LESS correctly?", "opts": ["A. We have had less responses than we were expecting.", "B. Students have fewer time to complete the task.", "C. We have had fewer responses than we were expecting.", "D. Less students enrolled this semester than last."], "ans": "C", "exp": ["❌ A — \"less responses\" — responses are countable (you can count them: 1 response, 2 responses) → must use FEWER.", "❌ B — \"fewer time\" — time is uncountable → must use LESS time.", "✅ C — CORRECT: \"fewer responses\" — responses are countable → fewer is correct. ✓", "❌ D — \"Less students\" — students are countable (1 student, 2 students) → must use FEWER students."]}, "gr-7": {"n": 7, "type": "mc", "stem": "Which sentence uses WHO or WHOM correctly?", "opts": ["A. Whom submitted the report to the principal?", "B. Who did you give the assignment to?", "C. Whom did you give the assignment to?", "D. Who did you speak with at the conference?"], "ans": "C", "exp": ["❌ A — \"Whom submitted\" — test: \"Him submitted\" ✗ → \"He submitted\" ✓ → use WHO not whom.", "❌ B — \"Who did you give...to\" — test: \"You gave it to him\" ✓ → him fits → use WHOM. So B is wrong.", "✅ C — CORRECT: \"Whom did you give...to\" — test: \"You gave it to him\" ✓ → him → whom. ✓", "❌ D — \"Who did you speak with\" — test: \"You spoke with him\" ✓ → him → should be WHOM. However, ending a sentence with \"whom\" (with whom did you speak?) is very formal. For LANTITE purposes, \"with whom\" is more formally correct, but this option would need \"whom\" to be correct."]}, "gr-8": {"n": 8, "type": "mc", "stem": "Which sentence has CONSISTENT tense and PARALLEL structure?", "opts": ["A. She completed her report, submits the forms, and informed the principal.", "B. She completed her report, submitted the forms, and informed the principal.", "C. She will complete her report, submitted the forms, and informs the principal.", "D. Students should read widely, writing regularly, and to speak confidently."], "ans": "B", "exp": ["❌ A — Tense switch: \"completed\" (past), \"submits\" (present), \"informed\" (past). All three must be past tense.", "✅ B — CORRECT: All three verbs are simple past: completed, submitted, informed. Consistent tense AND parallel structure (all past tense verbs) ✓", "❌ C — Tense inconsistency: \"will complete\" (future), \"submitted\" (past), \"informs\" (present). Completely inconsistent.", "❌ D — Parallel structure broken: \"read\" (base), \"writing\" (-ing form), \"to speak\" (infinitive) after \"should\". Must all be base form: read, write, speak."]}, "gr-9": {"n": 9, "type": "mc", "stem": "Which sentence is grammatically CORRECT?", "opts": ["A. The report infers that the school needs more funding.", "B. We can imply from the data that the intervention worked.", "C. The report implies that the school needs more funding.", "D. We can infer from that report that more funding is available."], "ans": "C", "exp": ["❌ A — \"The report infers\" — WRONG: reports/writers IMPLY. Only readers/listeners INFER. A report cannot infer.", "❌ B — \"We can imply from the data\" — WRONG: we (readers/analysts) INFER from data. Only writers/speakers imply.", "✅ C — CORRECT: \"The report implies\" — the report (text/writer) suggests without stating directly = implies ✓", "❌ D — \"We can infer from that report\" — grammatically this is correct (we as readers infer), but the meaning \"that more funding is available\" contradicts needing more funding. Option C is cleaner and clearly correct."]}, "gr-10": {"n": 10, "type": "mc", "stem": "Which sentence uses the correct REGISTER for a school report?", "opts": ["A. Zachary's done real good in all his sporting activities this year.", "B. Zachary done great in sport.", "C. Zachary has been excellent in all sporting activities throughout the year.", "D. Zachary's been top notch in sports, he's absolutely smashed it."], "ans": "C", "exp": ["❌ A — 'Done real good' is informal/incorrect grammar (should be 'done really well'). 'Done' without auxiliary (has done) is non-standard. Wrong register for a formal school report.", "❌ B — \"Zachary done great\" — missing auxiliary verb (has done). \"done great\" is non-standard/informal. Not acceptable in a formal school report.", "✅ C — CORRECT: Formal register. 'Has been excellent' — correct present perfect. 'Sporting activities' — precise formal vocabulary. 'Throughout the year' — formal time expression. This is exactly the language expected in a school report.", "❌ D — \"Top notch\", \"absolutely smashed it\" — slang/colloquial. Never acceptable in formal school documents."]}, "rd-t1-1": {"n": 1, "type": "mc", "stem": "What is Mrs Creevy mainly intending to communicate by saying she received 73 applications?", "opts": ["A. That she is a highly demanding employer who expects perfection.", "B. That her teaching staff are of high quality because she was very selective.", "C. That parents should be grateful their children have a place at the school.", "D. That she values teachers with strong academic qualifications above all."], "ans": "B", "exp": ["❌ A — While she is demanding, the 73 applications are specifically about staff quality — showing she rejected many to get the best. Not about being demanding in general.", "✅ B — CORRECT: Mrs Creevy is telling parents she had 73 applicants and rejected all but one (Miss Millborough) — implying her staff are the best of 74 applicants. The intent is to signal high staff quality.", "❌ C — She is not talking about places for students — she is talking about staff selection.", "❌ D — While qualifications are mentioned, her main point is about the RESULT of her selectiveness (quality staff), not about the criterion (qualifications) itself."]}, "rd-t1-2": {"n": 2, "type": "mc", "stem": "Dorothy felt a 'momentary qualm' because:", "opts": ["A. She sensed the students were hostile towards her.", "B. She was not confident managing a large class.", "C. She felt she was not qualified for the job she had taken.", "D. She was worried about what Mrs Creevy might do."], "ans": "C", "exp": ["❌ A — No hostility from students is described at this point. The qualm is internal — about herself.", "❌ B — Class management is not the specific concern. The text states she was \"too used to dealing with children ever to be afraid of them.\"", "✅ C — CORRECT: Dorothy \"had taken this teaching job under flagrantly false pretences, without any kind of qualification\" and \"knew virtually no history.\" The qualm = feeling like an impostor because she lacks the required content knowledge.", "❌ D — The qualm comes from within — her own sense of being unqualified — not from fear of Mrs Creevy specifically."]}, "rd-t1-3": {"n": 3, "type": "mc", "stem": "How does Dorothy's discovery that students know almost no history change her?", "opts": ["A. She feels relieved that she will not be tested on her knowledge.", "B. She feels motivated — she now sees clearly how she can help them.", "C. She feels surprised by how poor the previous teaching had been.", "D. She feels amused by the students' confused and disconnected answers."], "ans": "B", "exp": ["❌ A — Relief from not being tested is not stated. The text emphasises purpose and clarity, not just relief.", "✅ B — CORRECT: \"Dorothy seemed to see her way more clearly\" and \"her stage-fright vanished.\" Discovering they know nothing gives her a clear purpose and direction — she knows what she needs to teach. Motivation and clarity.", "❌ C — Surprise about previous teaching is not mentioned. The focus is on what Dorothy now feels, not judgement of the past.", "❌ D — No amusement is described. Dorothy is professional and purposeful in response to the students' answers."]}, "rd-t1-4": {"n": 4, "type": "mc", "stem": "Which saying best reflects Dorothy's experience at the end of the passage?", "opts": ["A. Spare the rod and spoil the child.", "B. When one teaches, two learn.", "C. Pleasure in the job puts perfection in the work.", "D. What salt is to food, passion is to teaching."], "ans": "B", "exp": ["❌ A — About discipline and punishment — not relevant to the ending. Dorothy is not thinking about discipline.", "✅ B — CORRECT: Dorothy discovers she must first find out what students know — she LEARNS from them before she can teach. \"When one teaches, two learn\" captures this mutual discovery process perfectly.", "❌ C — About pleasure in work leading to perfection. While she feels better, the text emphasises practical clarity from discovery, not pleasure → perfection.", "❌ D — Passion is not what drives her recovery. It is the practical realisation of what students don't know that gives her purpose."]}, "rd-t1-5": {"n": 5, "type": "mc", "stem": "What does the text suggest about the relationship between Mrs Creevy and Dorothy?", "opts": ["A. Mrs Creevy trusts Dorothy to maintain high standards.", "B. Dorothy feels inferior to Mrs Creevy and respects her authority.", "C. Mrs Creevy is suspicious of Dorothy's ability to keep order.", "D. Dorothy plans to challenge Mrs Creevy's authority once established."], "ans": "C", "exp": ["❌ A — Mrs Creevy's glance suggests the opposite — suspicion, not trust.", "❌ B — Dorothy feels like an impostor, which is different from feeling inferior to Mrs Creevy specifically. She does not express respect for her.", "✅ C — CORRECT: Mrs Creevy's pointed glance \"included Dorothy\" in the warning about \"trouble for somebody\" — implying she suspects Dorothy may not maintain discipline. She doubts Dorothy's competence.", "❌ D — No plan to challenge Mrs Creevy is mentioned or implied."]}, "rd-t2-1": {"n": 1, "type": "mc", "stem": "Which visitor would be REQUIRED to show a Working With Children Check?", "opts": ["A. A visiting speech pathologist running language sessions.", "B. A teacher visiting from another school to observe a lesson.", "C. A parent attending the school council meeting.", "D. An electrician replacing lights in the gymnasium on the weekend."], "ans": "A", "exp": ["✅ A — CORRECT: A speech pathologist is an allied health professional — explicitly listed as child-centred work. Not exempt (not a registered teacher or police). WWCC legally required, checked by office staff.", "❌ B — Registered teachers are EXEMPT from requiring a WWCC. They have already undergone higher-level screening.", "❌ C — A parent at a school council meeting is doing SCHOOL-CENTRED work (not child-centred direct work). WWCC recommended if repeated visits, but not legally required.", "❌ D — An electrician is school-centred (a tradesperson). Not doing direct child-centred work. WWCC not legally required (recommended only if visiting repeatedly)."]}, "rd-t2-2": {"n": 2, "type": "mc", "stem": "Who is responsible for checking that a required WWCC has been obtained?", "opts": ["A. The visiting professional themselves.", "B. Office staff at the school.", "C. The classroom teacher who requested the visit.", "D. The principal."], "ans": "B", "exp": ["❌ A — The visitor must hold the WWCC, but checking is not their responsibility at the school level.", "✅ B — CORRECT: The flowchart explicitly states the WWCC \"must be checked by office staff.\" This is a clear factual location question.", "❌ C — The classroom teacher is not named in the flowchart as responsible for checking.", "❌ D — The principal is not named as the person responsible for checking in the flowchart."]}, "rd-t2-3": {"n": 3, "type": "mc", "stem": "A parent comes to help with their child's swimming lessons. Are they exempt from the WWCC?", "opts": ["A. Yes — all parents are automatically exempt.", "B. Yes — because their own child is a participant in the activity.", "C. No — swimming is child-centred work and parents are never exempt.", "D. No — only registered teachers and police are exempt."], "ans": "B", "exp": ["❌ A — Not all parents are exempt. The exemption depends on the nature of their involvement.", "✅ B — CORRECT: The flowchart states that parents are exempt when \"their own child is a participant.\" A parent helping with their own child's swimming lesson meets this exact condition → exempt.", "❌ C — While swimming is child-centred, the parent has a specific exemption when their child is a participant.", "❌ D — The flowchart lists FOUR exempt categories: teachers, police, parents (whose child participates), and visitors under 18."]}, "rd-t2-4": {"n": 4, "type": "mc", "stem": "A union representative visits the school twice a year to meet with teaching staff. Which statement is MOST accurate?", "opts": ["A. A WWCC is legally required because the visit is child-centred.", "B. A WWCC is not required and is not recommended.", "C. A WWCC is recommended because the visits are repeated.", "D. A WWCC is legally required as a matter of standard procedure."], "ans": "C", "exp": ["❌ A — A union representative meeting with staff is SCHOOL-CENTRED (not child-centred). Legal requirement does not apply.", "❌ B — While not legally required, the flowchart states a WWCC is RECOMMENDED when school-centred visitors attend repeatedly. Twice a year = repeated visits.", "✅ C — CORRECT: Union visitors are school-centred. The flowchart says WWCC is \"recommended\" (not required) for school-centred visitors who visit repeatedly. Twice a year = repeated → recommended.", "❌ D — Legal requirement only applies to child-centred, non-exempt visitors."]}, "rd-t2-5": {"n": 5, "type": "mc", "stem": "The fact that visitors under 18 are exempt from the WWCC is an example of which type of exemption?", "opts": ["A. An exemption based on the visitor's professional role.", "B. An exemption based on the visitor's relationship to a student.", "C. An exemption based on the visitor's age.", "D. An exemption based on the nature of the work being done."], "ans": "C", "exp": ["❌ A — Professional role exemptions apply to registered teachers and police — not to age.", "❌ B — Relationship exemption applies to parents whose child is a participant.", "✅ C — CORRECT: The exemption for visitors under 18 is based entirely on their age. Children and young people cannot be required to hold a WWCC because they are minors themselves.", "❌ D — The work-type exemption relates to whether work is child-centred or school-centred — not directly to the age of the visitor."]}, "rd-t3-1": {"n": 1, "type": "mc", "stem": "According to the data, in which year did VET graduate satisfaction reach its highest level?", "opts": ["A. 2012", "B. 2013", "C. 2015", "D. 2016"], "ans": "C", "exp": ["❌ A — 2012: 78% — not the peak.", "❌ B — 2013: 83% — high but not the highest shown.", "✅ C — CORRECT: 2015 reached 84% — the highest data point across all years shown.", "❌ D — 2016: 82% — above target but below the 2015 peak of 84%."]}, "rd-t3-2": {"n": 2, "type": "mc", "stem": "The report states that the decline between 2015 and 2017 'should not be considered to represent a trend.' This statement suggests the decline is:", "opts": ["A. significant and concerning.", "B. predicted and expected.", "C. temporary and inconclusive.", "D. caused by a specific policy change."], "ans": "C", "exp": ["❌ A — The phrasing specifically cautions against treating it as significant — the opposite of this option.", "❌ B — It is not described as predicted; the caution is about interpretation, not prediction.", "✅ C — CORRECT: \"Should not be considered a trend\" = don't draw firm long-term conclusions = the decline may be temporary and the evidence is not conclusive. Treat with caution.", "❌ D — No specific policy change is attributed as the cause of the decline."]}, "rd-t3-3": {"n": 3, "type": "mc", "stem": "Which statement about VSL (VET Student Loans) is supported by the data?", "opts": ["A. VSL reduced overall graduate satisfaction rates.", "B. VSL completion rates were higher than under the previous scheme.", "C. VSL was introduced in response to low graduate employment rates.", "D. VSL affected all VET graduates equally."], "ans": "B", "exp": ["❌ A — VSL is associated with HIGHER completion rates, not lower satisfaction.", "✅ B — CORRECT: \"Unit completion rates for VSL-assisted students in 2017 were more than 17 percentage points higher than the rate achieved under the VET FEE-HELP scheme in 2016.\" Directly supported by the text.", "❌ C — The reason for VSL's introduction is not stated in this data. Employment rates are discussed separately.", "❌ D — VSL applies specifically to VSL-assisted students, not all VET graduates."]}, "rd-t3-4": {"n": 4, "type": "mc", "stem": "The report associates the increase in higher education graduate employment between 2016 and 2017 with:", "opts": ["A. improved VET course quality.", "B. government investment in education.", "C. conditions in the broader labour market.", "D. the introduction of the VSL program."], "ans": "C", "exp": ["❌ A — Course quality improvement is not cited as the cause of employment rate increases.", "❌ B — Government investment is not specifically mentioned as the cause.", "✅ C — CORRECT: The text states the increase was \"consistent with the overall labour market\" — meaning broad economic conditions, not specific education changes, drove the improvement.", "❌ D — The VSL program is linked to COMPLETION rates, not employment rates."]}, "rd-t3-5": {"n": 5, "type": "mc", "stem": "Based on the data provided, which statement about the 2014 graduate cohort is TRUE?", "opts": ["A. They had the lowest satisfaction levels of any cohort shown.", "B. They experienced the lowest employment rate but were recovering by 2017.", "C. Their employment rate was permanently affected by the Global Financial Crisis.", "D. They were less employable than 2017 graduates due to poorer qualifications."], "ans": "B", "exp": ["❌ A — Satisfaction levels and employment rates are different measures. The 2014 cohort had low EMPLOYMENT rates, not necessarily lowest satisfaction.", "✅ B — CORRECT: The text states the 2014 cohort experienced the lowest employment rate (consistent with GFC impact) but \"was recovering by 2017.\" Both parts of this statement are directly supported.", "❌ C — The text says they WERE recovering by 2017 — the impact was not permanent.", "❌ D — Qualification quality is not compared between cohorts in this data. The employment rate difference is attributed to labour market conditions, not qualifications."]}, "rd-t4-1": {"n": 1, "type": "mc", "stem": "How are the Rensselaer steps presented in relation to 'barriers between universities and communities'?", "opts": ["A. As a way of breaking through those barriers.", "B. As a physical embodiment of those barriers.", "C. As a device for concealing those barriers.", "D. As evidence that those barriers no longer exist."], "ans": "B", "exp": ["❌ A — The steps do the opposite of breaking barriers — they reinforce and make them physical.", "✅ B — CORRECT: The steps physically embody (make concrete) the metaphorical barriers. They ARE the barrier made visible and walkable. Cushman uses them as a symbol precisely because they physically enact what was previously an abstract idea.", "❌ C — The steps make barriers MORE visible, not concealed. The postcard even publicises them.", "❌ D — The text argues barriers persist even after the steps fell into ruin — the ideology continues."]}, "rd-t4-2": {"n": 2, "type": "mc", "stem": "The five tiny people in the postcard image are used to emphasise:", "opts": ["A. the diversity of people at the university.", "B. the small scale of human ambition in education.", "C. the intimidating scale of the university architecture.", "D. the persistence of human effort despite obstacles."], "ans": "C", "exp": ["❌ A — The text makes no comment about diversity from the postcard image specifically.", "❌ B — Human ambition is not the focus of this visual detail.", "✅ C — CORRECT: Five people looking \"very small\" against the massive steps = deliberate visual technique to emphasise the overwhelming, intimidating scale of the architecture. The contrast of human scale vs architectural scale is the point.", "❌ D — Persistence and effort are not the message here — the tiny figures convey smallness and intimidation, not determination."]}, "rd-t4-3": {"n": 3, "type": "mc", "stem": "'Today, the steps are in ruins, but the ideology of the steep steps persists.' The main function of this sentence is to:", "opts": ["A. summarise the history of the steps.", "B. create a contrast between physical decay and continuing discrimination.", "C. suggest that the university has made real progress on inclusion.", "D. explain why the steps were allowed to fall into disrepair."], "ans": "B", "exp": ["❌ A — It is not a historical summary — it makes a pointed argument about what persists.", "✅ B — CORRECT: Steps = physically ruined. Ideology = still persists. This is a deliberate contrast — even when the physical symbol crumbles, the mentality it represented continues. This is the text's central argument.", "❌ C — The text argues the OPPOSITE: despite physical changes, discrimination and exclusion persist.", "❌ D — No explanation for the disrepair is given; it is used rhetorically as a contrast."]}, "rd-t4-4": {"n": 4, "type": "mc", "stem": "The mention of Harvard and Princeton gates at the end of the passage serves to:", "opts": ["A. provide examples of universities that have successfully addressed access issues.", "B. show that the problem of physical exclusion exists at many prestigious universities.", "C. contrast exclusive universities with more accessible institutions.", "D. suggest that ornate gates are architecturally superior to steep steps."], "ans": "B", "exp": ["❌ A — The text describes the gates as performing the same exclusionary FUNCTION — not as success stories.", "✅ B — CORRECT: The gates at Harvard and Princeton are offered as additional examples of the same phenomenon — prestigious universities using grand architecture to physically exclude. The argument extends beyond Rensselaer to show this is a widespread pattern.", "❌ C — No accessible universities are mentioned for contrast.", "❌ D — Architectural quality is not the subject — function (exclusion) is the concern."]}, "rd-t4-5": {"n": 5, "type": "mc", "stem": "What is the main persuasive technique used throughout the text?", "opts": ["A. Citing many different academic sources to build authority.", "B. Presenting statistical evidence about access rates at universities.", "C. Taking one physical symbol and elaborating its meaning across multiple paragraphs.", "D. Relating a personal experience of exclusion from a university."], "ans": "C", "exp": ["❌ A — Only one source is cited (Cushman). The technique is symbolic, not multi-source.", "❌ B — No statistics or access rate data are presented.", "✅ C — CORRECT: The entire text takes ONE object (a set of stairs) and expands its symbolic meaning step by step — physical barrier → ideological barrier → disability exclusion → other universities' gates. Sustained symbolic elaboration is the dominant technique.", "❌ D — No personal experience is narrated by the author; the argument is analytical and symbolic."]}, "rd-t5-1": {"n": 1, "type": "mc", "stem": "Which hazard was assessed as having the HIGHEST risk in the norm study?", "opts": ["A. Trips and falls (score 4)", "B. Vehicle accident (score 3)", "C. Asthma / anaphylaxis (score 1)", "D. Sand in eyes (score 5)"], "ans": "C", "exp": ["❌ A — Score 4 = Moderate risk. Not the highest.", "❌ B — Score 3 = Moderate risk. Higher than 4 but not highest.", "✅ C — CORRECT: Score 1 = Extreme risk. The matrix shows lower score = HIGHER risk. Score 1 (Asthma/anaphylaxis) is the most extreme risk on the plan.", "❌ D — Score 5 = Low risk."]}, "rd-t5-2": {"n": 2, "type": "mc", "stem": "Who is responsible for administering first aid at the carnival?", "opts": ["A. Bernadette Sanders", "B. Morris Lochlan", "C. Julie Mao", "D. The supervising teacher at each event"], "ans": "C", "exp": ["❌ A — Bernadette Sanders is the principal, not the first-aid officer.", "❌ B — Morris Lochlan prepared the risk management plan.", "✅ C — CORRECT: Julie Mao is explicitly listed as \"First-aid officer.\" This is a direct retrieval question.", "❌ D — The supervising teacher manages the event — first aid is specifically assigned to Julie Mao."]}, "rd-t5-3": {"n": 3, "type": "mc", "stem": "Which hazard has control measures During only — NOT Prior?", "opts": ["A. Sand in eyes", "B. Bar hitting high jumper", "C. Boarding and disembarking coach", "D. Trips and falls"], "ans": "C", "exp": ["❌ A — Sand in eyes has both Prior AND During controls.", "❌ B — Bar hitting high jumper has both Prior AND During controls.", "✅ C — CORRECT: Boarding and disembarking the coach is marked During only (❌ Prior, ✅ During). This makes sense — students can only board/disembark at the event location, not before.", "❌ D — Trips and falls has both Prior AND During controls."]}, "rd-t5-4": {"n": 4, "type": "mc", "stem": "For the HIGH JUMP activity, who is specifically required to have EXPERIENCE (not just practice)?", "opts": ["A. Students only.", "B. The supervising teacher only.", "C. Both students and the supervising teacher.", "D. The first-aid officer and the supervising teacher."], "ans": "B", "exp": ["❌ A — Students are required to have prior PRACTICE — not experience with safety rules specifically.", "✅ B — CORRECT: The plan states the \"supervising teacher must have experience and knowledge of safety rules for high jump.\" Only teachers require experience. Students need prior practice.", "❌ C — Students need practice; teachers need experience. Different requirements for different roles.", "❌ D — The first-aid officer is not mentioned in the high jump requirements."]}, "rd-t5-5": {"n": 5, "type": "mc", "stem": "The shading in the Risk Assessment Matrix is used to:", "opts": ["A. make the document more visually appealing.", "B. highlight the most dangerous hazards only.", "C. group cells into levels of risk for easy reading.", "D. indicate which hazards have been addressed."], "ans": "C", "exp": ["❌ A — Visual appeal may be a side effect but is not the functional purpose of the shading.", "❌ B — Shading groups ALL three levels (extreme, moderate, low) — not just the dangerous ones.", "✅ C — CORRECT: The legend shows shading groups: 1–2 (extreme/red), 3–4 (moderate/orange), 5–6 (low/green). Shading = grouping scores into risk level categories for quick visual reading.", "❌ D — Shading indicates risk LEVEL, not whether a hazard has been addressed. All listed hazards have control measures."]}};
+
+function renderPQs(ids, containerId) {
+  var c = document.getElementById(containerId);
+  if (!c || c.dataset.built) return;
+  c.dataset.built = '1';
+  ids.forEach(function(qid) {
+    var q = PQ_REG[qid];
+    if (!q) { console.warn('Missing:', qid); return; }
+    var wrap = document.createElement('div');
+    wrap.className = 'qb';
+
+    var qnum = document.createElement('div');
+    qnum.className = 'qn';
+    qnum.textContent = 'Practice Q' + q.n;
+    wrap.appendChild(qnum);
+
+    var qstem = document.createElement('div');
+    qstem.className = 'qs';
+    qstem.innerHTML = q.stem;
+    wrap.appendChild(qstem);
+
+    var fb = document.createElement('div');
+    fb.className = 'off-fb';
+    fb.id = 'fb-' + qid;
+
+    if (q.type === 'mc') {
+      var optsDiv = document.createElement('div');
+      optsDiv.className = 'opts';
+      optsDiv.id = 'opts-' + qid;
+      q.opts.forEach(function(opt, i) {
+        var btn = document.createElement('button');
+        btn.className = 'op';
+        btn.innerHTML = opt;
+        btn.addEventListener('click', (function(qi, oi) {
+          return function() { pqMC(qi, oi); };
+        })(qid, i));
+        optsDiv.appendChild(btn);
+      });
+      wrap.appendChild(optsDiv);
+    } else {
+      var row = document.createElement('div');
+      row.className = 'off-sar';
+      var inp = document.createElement('input');
+      inp.className = 'off-sai';
+      inp.id = 'inp-' + qid;
+      inp.placeholder = 'Type your answer\u2026';
+      inp.addEventListener('keydown', (function(qi) {
+        return function(e) { if (e.key === 'Enter') pqSA(qi); };
+      })(qid));
+      var btn = document.createElement('button');
+      btn.className = 'off-sabtn';
+      btn.textContent = 'Check \u2713';
+      btn.addEventListener('click', (function(qi) {
+        return function() { pqSA(qi); };
+      })(qid));
+      row.appendChild(inp);
+      row.appendChild(btn);
+      wrap.appendChild(row);
+    }
+
+    wrap.appendChild(fb);
+    c.appendChild(wrap);
+  });
+}
+
+function pqMC(qid, idx) {
+  var q = PQ_REG[qid];
+  if (!q) return;
+  var optsDiv = document.getElementById('opts-' + qid);
+  if (!optsDiv) return;
+  var btns = optsDiv.querySelectorAll('.op');
+  if (btns[0] && btns[0].disabled) return;
+  btns.forEach(function(b) { b.disabled = true; });
+  var isRight = q.opts[idx] && q.opts[idx].charAt(0) === q.ans.charAt(0);
+  btns[idx].classList.add(isRight ? 'ok' : 'no');
+  if (!isRight) {
+    for (var i = 0; i < btns.length; i++) {
+      if (q.opts[i].charAt(0) === q.ans.charAt(0)) { btns[i].classList.add('rv'); break; }
+    }
+  }
+  var fb = document.getElementById('fb-' + qid);
+  fb.className = 'off-fb show ' + (isRight ? 'off-fb-ok' : 'off-fb-no');
+  var correctOpt = q.opts.find(function(o) { return o.charAt(0) === q.ans.charAt(0); }) || '';
+  var expHtml = (q.exp || []).map(function(e) { return '<div class="fe">' + e + '</div>'; }).join('');
+  fb.innerHTML = '<div class="fh">' + (isRight ? '\u2713 Correct!' : '\u2717 Not quite \u2014 Correct: ' + correctOpt) + '</div><div class="fo">' + expHtml + '</div>';
+}
+
+function pqSA(qid) {
+  var q = PQ_REG[qid];
+  if (!q) return;
+  var inp = document.getElementById('inp-' + qid);
+  if (!inp || inp.disabled) return;
+  inp.disabled = true;
+  var val = inp.value.trim().toLowerCase();
+  var ans = q.ans.toLowerCase();
+  var isRight = val === ans || val === ans.replace(/'/g, '');
+  var fb = document.getElementById('fb-' + qid);
+  fb.className = 'off-fb show ' + (isRight ? 'off-fb-ok' : 'off-fb-no');
+  var expText = typeof q.exp === 'string' ? q.exp : (q.exp ? q.exp.join(' ') : '');
+  fb.innerHTML = '<div class="fh">' + (isRight ? '\u2713 Correct!' : '\u2717 Not quite \u2014 Answer: ' + q.ans) + '</div><div class="fo"><div class="fe">' + expText + '</div></div>';
+}
+
+function initRulePQs() {
+  renderPQs(['sp-1','sp-2','sp-3','sp-4','sp-5','sp-6','sp-7','sp-8','sp-9','sp-10'], 'spell-pqs');
+  renderPQs(['pu-1','pu-2','pu-3','pu-4','pu-5','pu-6','pu-7','pu-8','pu-9','pu-10'], 'punct-pqs');
+  renderPQs(['gr-1','gr-2','gr-3','gr-4','gr-5','gr-6','gr-7','gr-8','gr-9','gr-10'], 'gram-pqs');
+}
+
+function initReadPQs() {
+  renderPQs(['rd-t1-1','rd-t1-2','rd-t1-3','rd-t1-4','rd-t1-5'], 'rpq-read-t1');
+  renderPQs(['rd-t2-1','rd-t2-2','rd-t2-3','rd-t2-4','rd-t2-5'], 'rpq-read-t2');
+  renderPQs(['rd-t3-1','rd-t3-2','rd-t3-3','rd-t3-4','rd-t3-5'], 'rpq-read-t3');
+  renderPQs(['rd-t4-1','rd-t4-2','rd-t4-3','rd-t4-4','rd-t4-5'], 'rpq-read-t4');
+  renderPQs(['rd-t5-1','rd-t5-2','rd-t5-3','rd-t5-4','rd-t5-5'], 'rpq-read-t5');
+  var vc = document.getElementById('vet-chart');
+  if (vc && !vc.dataset.built) { vc.dataset.built = '1'; buildVetChart(); }
+}
+
+
+
+function buildVetChart() {
+  const years = ['2007','2009','2011','2012','2013','2014','2015','2016','2017'];
+  const vals = [74,76,77,78,83,82,84,82,80];
+  const target = 80;
+  const w = Math.min(560, window.innerWidth - 60);
+  const h = 200;
+  const pad = {top:20, right:20, bottom:40, left:40};
+  const cw = w - pad.left - pad.right;
+  const ch = h - pad.top - pad.bottom;
+  const xStep = cw / (years.length - 1);
+  const yMin = 70; const yMax = 88;
+  const yScale = v => ch - ((v - yMin) / (yMax - yMin)) * ch;
+  const xScale = i => i * xStep;
+
+  let svg = '<svg width="' + w + '" height="' + h + '" style="display:block;max-width:100%;font-family:var(--font)">';
+  svg += '<g transform="translate(' + pad.left + ',' + pad.top + ')">';
+  // Grid lines
+  [72,76,80,84,88].forEach(v => {
+    const y = yScale(v);
+    svg += '<line x1="0" y1="' + y + '" x2="' + cw + '" y2="' + y + '" stroke="#e0e0e0" stroke-width="1"/>';
+    svg += '<text x="-6" y="' + (y+4) + '" text-anchor="end" font-size="10" fill="#666">' + v + '%</text>';
+  });
+  // Target line
+  const ty = yScale(target);
+  svg += '<line x1="0" y1="' + ty + '" x2="' + cw + '" y2="' + ty + '" stroke="#e87722" stroke-width="1.5" stroke-dasharray="5,3"/>';
+  svg += '<text x="' + (cw+3) + '" y="' + (ty+4) + '" font-size="10" fill="#e87722">Target 80%</text>';
+  // Bars
+  const barW = Math.max(12, xStep * 0.5);
+  years.forEach((yr, i) => {
+    const x = xScale(i) - barW/2;
+    const y = yScale(vals[i]);
+    const barH = ch - y;
+    svg += '<rect x="' + x + '" y="' + y + '" width="' + barW + '" height="' + barH + '" fill="' + (vals[i] >= target ? '#13b58f' : '#3b7dd8') + '" rx="2"/>';
+    svg += '<text x="' + xScale(i) + '" y="' + (y-4) + '" text-anchor="middle" font-size="9" fill="#333">' + vals[i] + '</text>';
+    svg += '<text x="' + xScale(i) + '" y="' + (ch+14) + '" text-anchor="middle" font-size="9" fill="#555" transform="rotate(-30,' + xScale(i) + ',' + (ch+14) + ')">' + yr + '</text>';
+  });
+  svg += '</g></svg>';
+  svg += '<div style="font-size:11px;color:var(--muted);margin-top:4px;text-align:center"><span style="display:inline-block;width:12px;height:12px;background:#13b58f;border-radius:2px;vertical-align:middle;margin-right:4px"></span>Above target&nbsp;&nbsp;<span style="display:inline-block;width:12px;height:12px;background:#3b7dd8;border-radius:2px;vertical-align:middle;margin-right:4px"></span>Below target&nbsp;&nbsp;<span style="border-top:2px dashed #e87722;display:inline-block;width:20px;vertical-align:middle;margin-right:4px"></span>80% target</div>';
+  document.getElementById('vet-chart').innerHTML = svg;
+}
+
 </script>
 
 </body>
